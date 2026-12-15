@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T01:50:21+00:00",
+  "generated_at": "2026-12-15T07:33:14+00:00",
   "source": "https://www.doctorofcredit.com/best-bank-account-bonuses/",
   "bonuses": [
     {
@@ -39,7 +39,7 @@
       "enriched": true,
       "enriched_at": "2026-10-30",
       "post_modified": "2023-02-26",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "3612ad57",
@@ -128,7 +128,7 @@
       "enriched": true,
       "enriched_at": "2026-10-30",
       "post_modified": "2026-09-17",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "5a0110d9",
@@ -233,7 +233,7 @@
       "enriched": true,
       "enriched_at": "2026-11-15",
       "post_modified": "2026-11-02",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -298,75 +298,6 @@
       }
     },
     {
-      "id": "ar-tx-tn-ok-mo-ks-simmons-bank-300-checking-bonus",
-      "bank": "Simmons Bank",
-      "title": "Simmons Bank – $900 Checking Bonus – AR, TX, TN, OK, MO & KS",
-      "section": "business",
-      "summary": "Three different tiers and top tier requires a $15,000 balance for three months.",
-      "doc_url": "https://www.doctorofcredit.com/ar-tx-tn-ok-mo-ks-simmons-bank-300-checking-bonus/",
-      "offer_url": null,
-      "bonus_min": 900,
-      "bonus_max": 900,
-      "availability": {
-        "nationwide": false,
-        "states": [
-          "AR",
-          "TX",
-          "TN",
-          "OK",
-          "MO",
-          "KS"
-        ]
-      },
-      "dd": {
-        "required": true,
-        "amount": 1000,
-        "deadline_days": null
-      },
-      "pull": "unknown",
-      "chexsystems": "Unknown",
-      "cc_funding": "Unknown if credit card funding is possible",
-      "monthly_fee": {
-        "amount": 0,
-        "avoidable": true
-      },
-      "etf": null,
-      "household_limit": "None",
-      "expiration": null,
-      "anti_churn_months": null,
-      "additional_requirements": "See below",
-      "enriched": true,
-      "enriched_at": "2026-10-31",
-      "post_modified": "2026-03-31",
-      "last_seen": "2026-11-30",
-      "conditions": [
-        {
-          "id": "1b78c9c1",
-          "kind": "direct_deposit",
-          "text": "Direct deposit of $1000",
-          "amount": 1000,
-          "days": null,
-          "count": null,
-          "source": "doc"
-        },
-        {
-          "id": "93f158bf",
-          "kind": "direct_deposit",
-          "text": "Tier 1 – Earn $150 for each statement cycle Receive one (1) or more qualifying direct deposits in your Account totaling at least $1,000 during the statement cycle.",
-          "amount": 1000,
-          "days": null,
-          "count": 1,
-          "source": "doc"
-        }
-      ],
-      "hold_days": null,
-      "terms": {
-        "status": "none",
-        "url": null,
-        "fetched_at": null
-      }
-    },
-    {
       "id": "axos-bank-100-business-checking-bonus-business-must-be-incorporated-after-6-1-20",
       "bank": "Axos Bank",
       "title": "Axos Bank $100/$200 Business Checking",
@@ -403,7 +334,7 @@
       "enriched": true,
       "enriched_at": "2026-10-31",
       "post_modified": "2025-11-12",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "57bf745e",
@@ -523,7 +454,7 @@
       "enriched": true,
       "enriched_at": "2026-11-15",
       "post_modified": "2026-10-04",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -716,7 +647,7 @@
       "enriched": true,
       "enriched_at": "2026-11-15",
       "post_modified": "2026-06-13",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -832,7 +763,7 @@
       "enriched": true,
       "enriched_at": "2026-11-15",
       "post_modified": "2026-10-13",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "910329f1",
@@ -964,7 +895,7 @@
       "enriched": true,
       "enriched_at": "2026-11-15",
       "post_modified": "2026-09-20",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -1066,7 +997,7 @@
       "enriched": true,
       "enriched_at": "2026-11-16",
       "post_modified": "2026-03-02",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -1153,7 +1084,7 @@
       "enriched": true,
       "enriched_at": "2026-11-16",
       "post_modified": "2026-06-03",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -1292,7 +1223,7 @@
       "enriched": true,
       "enriched_at": "2026-11-16",
       "post_modified": "2024-08-20",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -1386,7 +1317,7 @@
       "enriched": true,
       "enriched_at": "2026-11-16",
       "post_modified": "2026-11-02",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -1478,7 +1409,7 @@
       "enriched": true,
       "enriched_at": "2026-10-31",
       "post_modified": "2026-10-02",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "d2880bec",
@@ -1585,7 +1516,7 @@
       "enriched": true,
       "enriched_at": "2026-10-31",
       "post_modified": "2026-09-27",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "9fd72d4a",
@@ -1710,7 +1641,7 @@
       "enriched": true,
       "enriched_at": "2026-11-06",
       "post_modified": "2026-11-04",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "56c90995",
@@ -1975,7 +1906,7 @@
       "enriched": true,
       "enriched_at": "2026-10-31",
       "post_modified": "2026-10-03",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "b4ac7db3",
@@ -2129,7 +2060,7 @@
       "enriched": true,
       "enriched_at": "2026-11-16",
       "post_modified": "2026-06-16",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "88bf6024",
@@ -2200,7 +2131,7 @@
       "enriched": true,
       "enriched_at": "2026-11-17",
       "post_modified": "2026-09-12",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "57bf745e",
@@ -2288,7 +2219,7 @@
       "enriched": true,
       "enriched_at": "2026-11-17",
       "post_modified": "2026-07-18",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -2409,7 +2340,7 @@
       "enriched": true,
       "enriched_at": "2026-11-17",
       "post_modified": "2026-10-01",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -2485,7 +2416,7 @@
       "enriched": true,
       "enriched_at": "2026-11-17",
       "post_modified": "2026-08-15",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "f55087ed",
@@ -2567,7 +2498,7 @@
       "enriched": true,
       "enriched_at": "2026-11-17",
       "post_modified": "2026-05-08",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -2751,7 +2682,7 @@
       "enriched": true,
       "enriched_at": "2026-11-18",
       "post_modified": "2024-07-08",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -2990,7 +2921,7 @@
       "enriched": true,
       "enriched_at": "2026-11-30",
       "post_modified": "2026-08-12",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "06fd2531",
@@ -3102,7 +3033,7 @@
       "enriched": true,
       "enriched_at": "2026-11-30",
       "post_modified": "2026-08-12",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "06fd2531",
@@ -3214,7 +3145,7 @@
       "enriched": true,
       "enriched_at": "2026-11-18",
       "post_modified": "2023-01-10",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -3314,7 +3245,7 @@
       "enriched": true,
       "enriched_at": "2026-11-18",
       "post_modified": "2026-04-20",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -3378,7 +3309,7 @@
       "enriched": true,
       "enriched_at": "2026-11-19",
       "post_modified": "2026-06-17",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -3451,7 +3382,7 @@
       "enriched": true,
       "enriched_at": "2026-11-19",
       "post_modified": "2026-06-17",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -3527,7 +3458,7 @@
       "enriched": true,
       "enriched_at": "2026-11-19",
       "post_modified": "2026-03-27",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -3594,7 +3525,7 @@
       "enriched": true,
       "enriched_at": "2026-11-19",
       "post_modified": "2026-01-11",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -3697,7 +3628,7 @@
       "enriched": true,
       "enriched_at": "2026-11-19",
       "post_modified": "2025-07-21",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "910329f1",
@@ -3806,7 +3737,7 @@
       "enriched": true,
       "enriched_at": "2026-11-20",
       "post_modified": "2026-10-02",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -3900,7 +3831,7 @@
       "enriched": true,
       "enriched_at": "2026-11-20",
       "post_modified": "2026-10-02",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -4001,115 +3932,6 @@
       }
     },
     {
-      "id": "ca-usc-credit-union-250-checking-bonus",
-      "bank": "USC Credit Union",
-      "title": "USC Credit Union $400 – CA",
-      "section": "state",
-      "summary": "Also requires some debit card transactions.",
-      "doc_url": "https://www.doctorofcredit.com/ca-usc-credit-union-250-checking-bonus/",
-      "offer_url": "https://info.usccreditunion.org/400bonus",
-      "bonus_min": 400,
-      "bonus_max": 400,
-      "availability": {
-        "nationwide": false,
-        "states": [
-          "CA"
-        ]
-      },
-      "dd": {
-        "required": true,
-        "amount": 2000,
-        "deadline_days": 60
-      },
-      "pull": "soft",
-      "chexsystems": "Unknown, sensitive",
-      "cc_funding": "Unknown if credit card funding is possible",
-      "monthly_fee": {
-        "amount": 0,
-        "avoidable": true
-      },
-      "etf": null,
-      "household_limit": "None listed",
-      "expiration": null,
-      "anti_churn_months": null,
-      "additional_requirements": "See below",
-      "enriched": true,
-      "enriched_at": "2026-11-20",
-      "post_modified": "2026-07-11",
-      "last_seen": "2026-11-30",
-      "conditions": [
-        {
-          "id": "1b78c9c1",
-          "kind": "direct_deposit",
-          "text": "Direct deposit of $1000",
-          "amount": 1000,
-          "days": 60,
-          "count": null,
-          "source": "doc"
-        },
-        {
-          "id": "e7f75d83",
-          "kind": "fee",
-          "text": "To receive the checking bonus all requirements must be met: Open a new USC Credit Union personal checking account using promotional code: at account opening, which is subject to membership eligibility (membership fee may apply;",
-          "amount": null,
-          "days": null,
-          "count": null,
-          "source": "doc"
-        },
-        {
-          "id": "1b1eed09",
-          "kind": "direct_deposit",
-          "text": "Have qualifying direct deposits totaling $1,000 or more every 30 days for the first 90 days of checking account opening.",
-          "amount": 1000,
-          "days": null,
-          "count": null,
-          "source": "doc"
-        },
-        {
-          "id": "e869192f",
-          "kind": "direct_deposit",
-          "text": "Your direct deposit needs to be an electronic deposit of your paycheck, pension, or government benefits (such as Social Security) from your employer or the government.",
-          "amount": null,
-          "days": null,
-          "count": null,
-          "source": "doc"
-        },
-        {
-          "id": "a9826851",
-          "kind": "direct_deposit",
-          "text": "Person to Person payments (such as Zelle®, Bill Pay, Cash Apps, ACH transfers between external bank accounts, etc.) are not considered a direct deposit.",
-          "amount": null,
-          "days": null,
-          "count": null,
-          "source": "doc"
-        },
-        {
-          "id": "f97b1d37",
-          "kind": "deposit",
-          "text": "Micro-deposits are small deposits, typically less than $1, that are sent to your account to verify it is the correct account;",
-          "amount": 1,
-          "days": null,
-          "count": null,
-          "source": "doc"
-        },
-        {
-          "id": "52a0d93c",
-          "kind": "transactions",
-          "text": "Make a minimum of ten (10) debit card transactions or more every 30 days for the first 90 days of checking account opening.",
-          "amount": null,
-          "days": null,
-          "count": 10,
-          "source": "doc"
-        }
-      ],
-      "hold_days": null,
-      "terms": {
-        "status": "error",
-        "url": "https://info.usccreditunion.org/400bonus",
-        "fetched_at": "2026-11-21"
-      }
-    },
-    {
       "id": "capital-one-300-1500-savings-bonus-requires-20000-100000-deposit",
       "bank": "Capital One",
       "title": "Capital One Up To $1,500 Bonus",
@@ -4146,7 +3968,7 @@
       "enriched": true,
       "enriched_at": "2026-11-01",
       "post_modified": "2026-09-11",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "32a824fc",
@@ -4247,7 +4069,7 @@
       "enriched": true,
       "enriched_at": "2026-11-01",
       "post_modified": "2026-03-10",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "06fd2531",
@@ -4357,7 +4179,7 @@
       "enriched": true,
       "enriched_at": "2026-11-01",
       "post_modified": "2026-05-17",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "28775906",
@@ -4413,7 +4235,7 @@
       "enriched": true,
       "enriched_at": "2026-11-01",
       "post_modified": "2026-08-20",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "6ee3f620",
@@ -4469,7 +4291,7 @@
       "enriched": true,
       "enriched_at": "2026-11-02",
       "post_modified": "2026-10-30",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "f7c02df8",
@@ -4534,7 +4356,7 @@
       "enriched": true,
       "enriched_at": "2026-11-02",
       "post_modified": "2026-10-30",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "f7c02df8",
@@ -4598,7 +4420,7 @@
       "enriched": true,
       "enriched_at": "2026-11-20",
       "post_modified": "2025-07-08",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "8a7d1bed",
@@ -4694,7 +4516,7 @@
       "enriched": true,
       "enriched_at": "2026-11-03",
       "post_modified": "2026-06-06",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "910329f1",
@@ -4770,7 +4592,7 @@
       "enriched": true,
       "enriched_at": "2026-11-20",
       "post_modified": "2024-03-26",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -4924,7 +4746,7 @@
       "enriched": true,
       "enriched_at": "2026-11-02",
       "post_modified": "2026-07-03",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "79fa2810",
@@ -5015,7 +4837,7 @@
       "enriched": true,
       "enriched_at": "2026-11-21",
       "post_modified": "2026-07-05",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "3bdbf936",
@@ -5163,7 +4985,7 @@
       "enriched": true,
       "enriched_at": "2026-11-21",
       "post_modified": "2026-05-25",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "910329f1",
@@ -5309,7 +5131,7 @@
       "enriched": true,
       "enriched_at": "2026-10-28",
       "post_modified": "2026-10-26",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -5467,7 +5289,7 @@
       "enriched": true,
       "enriched_at": "2026-12-05",
       "post_modified": "2026-11-16",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -5713,7 +5535,7 @@
       "enriched": true,
       "enriched_at": "2026-11-03",
       "post_modified": "2026-10-02",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "57bf745e",
@@ -5898,7 +5720,7 @@
       "enriched": true,
       "enriched_at": "2026-11-21",
       "post_modified": "2026-10-09",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -5975,7 +5797,7 @@
       "enriched": true,
       "enriched_at": "2026-11-21",
       "post_modified": "2026-10-02",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "1d0e2d7e",
@@ -6045,7 +5867,7 @@
       "enriched": true,
       "enriched_at": "2026-11-21",
       "post_modified": "2024-07-07",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -6142,7 +5964,7 @@
       "enriched": true,
       "enriched_at": "2026-10-27",
       "post_modified": "2026-09-20",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "68052a8d",
@@ -6269,7 +6091,7 @@
       "enriched": true,
       "enriched_at": "2026-10-27",
       "post_modified": "2026-10-16",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -6491,7 +6313,7 @@
       "enriched": true,
       "enriched_at": "2026-11-22",
       "post_modified": "2026-09-13",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -6617,7 +6439,7 @@
       "enriched": true,
       "enriched_at": "2026-11-22",
       "post_modified": "2026-07-12",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -6716,7 +6538,7 @@
       "enriched": true,
       "enriched_at": "2026-11-04",
       "post_modified": "2026-07-13",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c08edc1f",
@@ -6905,7 +6727,7 @@
       "enriched": true,
       "enriched_at": "2026-11-03",
       "post_modified": "2026-07-02",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "f55087ed",
@@ -7066,7 +6888,7 @@
       "enriched": true,
       "enriched_at": "2026-11-04",
       "post_modified": "2026-07-03",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "d2880bec",
@@ -7212,7 +7034,7 @@
       "enriched": true,
       "enriched_at": "2026-11-28",
       "post_modified": "2026-10-03",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "abe47aa4",
@@ -7268,7 +7090,7 @@
       "enriched": true,
       "enriched_at": "2026-11-06",
       "post_modified": "2026-11-05",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "1fc9f6ad",
@@ -7453,7 +7275,7 @@
       "enriched": true,
       "enriched_at": "2026-11-22",
       "post_modified": "2026-10-02",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -7521,7 +7343,7 @@
       "enriched": true,
       "enriched_at": "2026-11-22",
       "post_modified": "2026-09-15",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -7657,7 +7479,7 @@
       "enriched": true,
       "enriched_at": "2026-12-13",
       "post_modified": "2026-10-11",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -7781,7 +7603,7 @@
       "terms": {
         "status": "ok",
         "url": "https://www.ccuflorida.org/offer",
-        "fetched_at": "2026-11-14"
+        "fetched_at": "2026-12-15"
       }
     },
     {
@@ -7824,7 +7646,7 @@
       "enriched": true,
       "enriched_at": "2026-11-23",
       "post_modified": "2026-07-13",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -7962,7 +7784,7 @@
       "enriched": true,
       "enriched_at": "2026-10-27",
       "post_modified": "2026-10-20",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -8093,7 +7915,7 @@
       "enriched": true,
       "enriched_at": "2026-11-23",
       "post_modified": "2026-07-17",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -8305,7 +8127,7 @@
       "enriched": true,
       "enriched_at": "2026-11-23",
       "post_modified": "2026-06-13",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "3612ad57",
@@ -8376,7 +8198,7 @@
       "enriched": true,
       "enriched_at": "2026-11-23",
       "post_modified": "2026-11-07",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -8477,7 +8299,7 @@
       "enriched": true,
       "enriched_at": "2026-11-23",
       "post_modified": "2026-02-02",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "3612ad57",
@@ -8553,7 +8375,7 @@
       "enriched": true,
       "enriched_at": "2026-11-24",
       "post_modified": "2026-06-13",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "57bf745e",
@@ -8656,7 +8478,7 @@
       "enriched": true,
       "enriched_at": "2026-11-24",
       "post_modified": "2026-01-22",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -8813,7 +8635,7 @@
       "enriched": true,
       "enriched_at": "2026-11-24",
       "post_modified": "2026-01-24",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "d2880bec",
@@ -8941,6 +8763,115 @@
       }
     },
     {
+      "id": "fl-only-velocity-community-credit-union-400-checking-bonus",
+      "bank": "Velocity Community Credit Union",
+      "title": "Velocity Community Credit Union $400 – FL, Palm Beach County only",
+      "section": "regional",
+      "summary": "Previously this was only $100.",
+      "doc_url": "https://www.doctorofcredit.com/fl-only-velocity-community-credit-union-400-checking-bonus/",
+      "offer_url": "https://pages.services/vccu4u.org/checking-bonus-2026/",
+      "bonus_min": 400,
+      "bonus_max": 400,
+      "availability": {
+        "nationwide": false,
+        "states": [
+          "FL"
+        ]
+      },
+      "dd": {
+        "required": true,
+        "amount": 1000,
+        "deadline_days": 60
+      },
+      "pull": "soft",
+      "chexsystems": "Unknown",
+      "cc_funding": "Unknown",
+      "monthly_fee": {
+        "amount": 0,
+        "avoidable": true
+      },
+      "etf": null,
+      "household_limit": "None",
+      "expiration": "2026-12-31",
+      "anti_churn_months": 12,
+      "additional_requirements": "None",
+      "enriched": true,
+      "enriched_at": "2026-12-15",
+      "post_modified": "2026-12-14",
+      "last_seen": "2026-12-15",
+      "conditions": [
+        {
+          "id": "1b78c9c1",
+          "kind": "direct_deposit",
+          "text": "Direct deposit of $1000",
+          "amount": 1000,
+          "days": 60,
+          "count": null,
+          "source": "doc"
+        },
+        {
+          "id": "0bb43dd3",
+          "kind": "fee",
+          "text": "See a member services representative for details regarding fees and terms.",
+          "amount": null,
+          "days": null,
+          "count": null,
+          "source": "doc"
+        },
+        {
+          "id": "fec52658",
+          "kind": "direct_deposit",
+          "text": "establish direct deposit of at least $750 a month;",
+          "amount": 750,
+          "days": null,
+          "count": null,
+          "source": "doc"
+        },
+        {
+          "id": "29790f04",
+          "kind": "transactions",
+          "text": "Accept a debit card and complete 10 transactions.",
+          "amount": null,
+          "days": null,
+          "count": 10,
+          "source": "doc"
+        },
+        {
+          "id": "2dce39a1",
+          "kind": "direct_deposit",
+          "text": "Direct Deposit must be an ACH deposit of your paycheck, pension, or government benefits (such as social security) from your employer or the government.",
+          "amount": null,
+          "days": null,
+          "count": null,
+          "source": "doc"
+        },
+        {
+          "id": "1a32119c",
+          "kind": "keep_open",
+          "text": "To receive a bonus, the account must remain open and in good standing.",
+          "amount": null,
+          "days": null,
+          "count": null,
+          "source": "doc"
+        },
+        {
+          "id": "05387957",
+          "kind": "direct_deposit",
+          "text": "Establish qualifying direct deposits of at least $750 per month.",
+          "amount": 750,
+          "days": null,
+          "count": null,
+          "source": "bank"
+        }
+      ],
+      "hold_days": null,
+      "terms": {
+        "status": "ok",
+        "url": "https://pages.services/vccu4u.org/checking-bonus-2026/",
+        "fetched_at": "2026-12-15"
+      }
+    },
+    {
       "id": "fl-only-vystar-credit-union-175-checking-bonus",
       "bank": "VyStar Credit Union",
       "title": "VyStar Credit Union – $175 – FL, GA Only",
@@ -8980,7 +8911,7 @@
       "enriched": true,
       "enriched_at": "2026-12-07",
       "post_modified": "2026-10-05",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -9071,7 +9002,7 @@
       "enriched": true,
       "enriched_at": "2026-11-24",
       "post_modified": "2025-01-02",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -9163,7 +9094,7 @@
       "enriched": true,
       "enriched_at": "2026-11-24",
       "post_modified": "2026-02-25",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "d4adf346",
@@ -9315,7 +9246,7 @@
       "enriched": true,
       "enriched_at": "2026-11-04",
       "post_modified": "2026-06-17",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [],
       "hold_days": null,
       "terms": {
@@ -9361,7 +9292,7 @@
       "enriched": true,
       "enriched_at": "2026-11-04",
       "post_modified": "2026-06-04",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -9543,7 +9474,7 @@
       "enriched": true,
       "enriched_at": "2026-11-25",
       "post_modified": "2026-08-21",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "4097c4c2",
@@ -9699,7 +9630,7 @@
       "enriched": true,
       "enriched_at": "2026-11-04",
       "post_modified": "2026-05-02",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "910329f1",
@@ -9781,7 +9712,7 @@
       "enriched": true,
       "enriched_at": "2026-11-25",
       "post_modified": "2026-10-10",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -9846,7 +9777,7 @@
       "enriched": true,
       "enriched_at": "2026-11-05",
       "post_modified": "2025-12-15",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "b4ac7db3",
@@ -9904,7 +9835,7 @@
       "enriched": true,
       "enriched_at": "2026-11-25",
       "post_modified": "2026-09-17",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "d2880bec",
@@ -10088,7 +10019,7 @@
       "enriched": true,
       "enriched_at": "2026-11-05",
       "post_modified": "2026-08-07",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "57bf745e",
@@ -10288,7 +10219,7 @@
       "enriched": true,
       "enriched_at": "2026-11-05",
       "post_modified": "2026-08-20",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -10375,7 +10306,7 @@
       "enriched": true,
       "enriched_at": "2026-11-06",
       "post_modified": "2026-11-02",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "af708591",
@@ -10586,7 +10517,7 @@
       "enriched": true,
       "enriched_at": "2026-11-25",
       "post_modified": "2021-01-02",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "3612ad57",
@@ -10686,7 +10617,7 @@
       "enriched": true,
       "enriched_at": "2026-11-26",
       "post_modified": "2025-11-08",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [],
       "hold_days": null,
       "terms": {
@@ -10734,7 +10665,7 @@
       "enriched": true,
       "enriched_at": "2026-11-25",
       "post_modified": "2026-06-05",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -10801,7 +10732,7 @@
       "enriched": true,
       "enriched_at": "2026-11-26",
       "post_modified": "2026-11-23",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -11005,7 +10936,7 @@
       "enriched": true,
       "enriched_at": "2026-11-26",
       "post_modified": "2026-11-16",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -11138,7 +11069,7 @@
       "enriched": true,
       "enriched_at": "2026-11-07",
       "post_modified": "2026-07-14",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c8760b5d",
@@ -11295,7 +11226,7 @@
       "enriched": true,
       "enriched_at": "2026-11-26",
       "post_modified": "2026-04-10",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -11465,7 +11396,7 @@
       "enriched": true,
       "enriched_at": "2026-11-26",
       "post_modified": "2026-10-02",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "91a812bf",
@@ -11554,7 +11485,7 @@
       "enriched": true,
       "enriched_at": "2026-11-27",
       "post_modified": "2026-07-13",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -11652,7 +11583,7 @@
       "enriched": true,
       "enriched_at": "2026-11-27",
       "post_modified": "2026-09-03",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "9f5c4066",
@@ -11723,7 +11654,7 @@
       "enriched": true,
       "enriched_at": "2026-11-06",
       "post_modified": "2026-09-10",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -12167,7 +12098,7 @@
       "enriched": true,
       "enriched_at": "2026-12-13",
       "post_modified": "2026-10-10",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "57bf745e",
@@ -12289,9 +12220,9 @@
       ],
       "hold_days": 180,
       "terms": {
-        "status": "ok",
+        "status": "error",
         "url": "https://www.cibmbank.com/basicbusinesspromo.html",
-        "fetched_at": "2026-11-14"
+        "fetched_at": "2026-12-15"
       }
     },
     {
@@ -12334,7 +12265,7 @@
       "enriched": true,
       "enriched_at": "2026-11-28",
       "post_modified": "2026-11-02",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "3612ad57",
@@ -12445,7 +12376,7 @@
       "enriched": true,
       "enriched_at": "2026-11-27",
       "post_modified": "2026-10-30",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "f7c02df8",
@@ -12627,7 +12558,7 @@
       "enriched": true,
       "enriched_at": "2026-11-27",
       "post_modified": "2026-01-01",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -12773,7 +12704,7 @@
       "enriched": true,
       "enriched_at": "2026-11-28",
       "post_modified": "2025-11-23",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "4230e14e",
@@ -12912,7 +12843,7 @@
       "enriched": true,
       "enriched_at": "2026-11-05",
       "post_modified": "2026-10-30",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -13012,7 +12943,7 @@
       "enriched": true,
       "enriched_at": "2026-11-05",
       "post_modified": "2026-10-29",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "01dfaeec",
@@ -13070,7 +13001,7 @@
       "enriched": true,
       "enriched_at": "2026-11-28",
       "post_modified": "2026-08-10",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "6ee3f620",
@@ -13186,7 +13117,7 @@
       "enriched": true,
       "enriched_at": "2026-11-28",
       "post_modified": "2026-10-04",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -13251,6 +13182,94 @@
       }
     },
     {
+      "id": "ky-only-transcend-credit-union-200-checking-bonus",
+      "bank": "Transcend Credit Union",
+      "title": "Transcend Credit Union $250 – KY",
+      "section": "state",
+      "summary": "Has been lower with a direct deposit not required before.",
+      "doc_url": "https://www.doctorofcredit.com/ky-only-transcend-credit-union-200-checking-bonus/",
+      "offer_url": "https://www.transcendcu.com/assets/files/BgEoqqS7",
+      "bonus_min": 250,
+      "bonus_max": 250,
+      "availability": {
+        "nationwide": false,
+        "states": [
+          "KY"
+        ]
+      },
+      "dd": {
+        "required": true,
+        "amount": 500,
+        "deadline_days": 90
+      },
+      "pull": "soft",
+      "chexsystems": "Unknown",
+      "cc_funding": "Unknown",
+      "monthly_fee": null,
+      "etf": null,
+      "household_limit": "None listed",
+      "expiration": null,
+      "anti_churn_months": null,
+      "additional_requirements": "See below",
+      "enriched": true,
+      "enriched_at": "2026-12-15",
+      "post_modified": "2026-12-10",
+      "last_seen": "2026-12-15",
+      "conditions": [
+        {
+          "id": "c9ca6d4c",
+          "kind": "direct_deposit",
+          "text": "Direct deposit of $500",
+          "amount": 500,
+          "days": 90,
+          "count": null,
+          "source": "doc"
+        },
+        {
+          "id": "88d694a0",
+          "kind": "balance",
+          "text": "$5 minimum balance required in regular savings account to open and maintain Transcend CU membership in good standing.",
+          "amount": 5,
+          "days": null,
+          "count": null,
+          "source": "doc"
+        },
+        {
+          "id": "cb1afd14",
+          "kind": "direct_deposit",
+          "text": "Must perform 20 combined check, ePay, is nature-based debit card transactions and have an aggregate direct deposit of $800 or more in any one month during first 90 days of membership.",
+          "amount": 800,
+          "days": null,
+          "count": null,
+          "source": "doc"
+        },
+        {
+          "id": "d3873832",
+          "kind": "fee",
+          "text": "Additionally, fees may reduce earnings on account.",
+          "amount": null,
+          "days": null,
+          "count": null,
+          "source": "doc"
+        },
+        {
+          "id": "b915d561",
+          "kind": "direct_deposit",
+          "text": "Incentive qualifications: the new checking account must have a minimum of 20 debit card transactions post or receive $500 in cumulative direct deposits within the first 90 days.",
+          "amount": 500,
+          "days": null,
+          "count": null,
+          "source": "bank"
+        }
+      ],
+      "hold_days": null,
+      "terms": {
+        "status": "ok",
+        "url": "https://www.transcendcu.com/assets/files/BgEoqqS7",
+        "fetched_at": "2026-12-15"
+      }
+    },
+    {
       "id": "ky-tn-il-in-mo-cfsb-100-checking-bonus-direct-deposit-not-required",
       "bank": "CFSB",
       "title": "CFSB $100 Checking Bonus, Direct Deposit Not Required – KY, TN, IL, IN, MO",
@@ -13290,7 +13309,7 @@
       "enriched": true,
       "enriched_at": "2026-12-14",
       "post_modified": "2026-11-02",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "bbad91ba",
@@ -13333,7 +13352,7 @@
       "terms": {
         "status": "ok",
         "url": "https://www.cfsbky.com/personal-checking/community-classic-checking",
-        "fetched_at": "2026-11-14"
+        "fetched_at": "2026-12-15"
       }
     },
     {
@@ -13379,7 +13398,7 @@
       "enriched": true,
       "enriched_at": "2026-11-08",
       "post_modified": "2026-08-24",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "48f22df7",
@@ -13549,7 +13568,7 @@
       "enriched": true,
       "enriched_at": "2026-11-07",
       "post_modified": "2026-09-12",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "f7c02df8",
@@ -13686,7 +13705,7 @@
       "enriched": true,
       "enriched_at": "2026-11-30",
       "post_modified": "2026-11-23",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "a288b440",
@@ -13805,7 +13824,7 @@
       "enriched": true,
       "enriched_at": "2026-11-07",
       "post_modified": "2026-09-10",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "d78dc622",
@@ -13884,7 +13903,7 @@
       "enriched": true,
       "enriched_at": "2026-11-29",
       "post_modified": "2024-08-22",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -13969,7 +13988,7 @@
       "enriched": true,
       "enriched_at": "2026-11-29",
       "post_modified": "2026-03-09",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -14043,7 +14062,7 @@
       "enriched": true,
       "enriched_at": "2026-11-29",
       "post_modified": "2025-09-15",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -14139,7 +14158,7 @@
       "enriched": true,
       "enriched_at": "2026-11-29",
       "post_modified": "2026-07-10",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -14270,7 +14289,7 @@
       "enriched": true,
       "enriched_at": "2026-12-02",
       "post_modified": "2026-07-05",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -14439,7 +14458,7 @@
       "enriched": true,
       "enriched_at": "2026-12-02",
       "post_modified": "2025-01-13",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "48f22df7",
@@ -14515,7 +14534,7 @@
       "enriched": true,
       "enriched_at": "2026-12-02",
       "post_modified": "2026-11-24",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -14588,7 +14607,7 @@
       "enriched": true,
       "enriched_at": "2026-12-02",
       "post_modified": "2026-06-13",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "55156946",
@@ -14656,7 +14675,7 @@
       "enriched": true,
       "enriched_at": "2026-12-03",
       "post_modified": "2026-11-15",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -14815,7 +14834,7 @@
       "enriched": true,
       "enriched_at": "2026-11-08",
       "post_modified": "2026-07-25",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "2430e723",
@@ -14911,7 +14930,7 @@
       "enriched": true,
       "enriched_at": "2026-12-03",
       "post_modified": "2026-11-15",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -15013,7 +15032,7 @@
       "enriched": true,
       "enriched_at": "2026-12-03",
       "post_modified": "2026-11-16",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ce3eb78b",
@@ -15217,7 +15236,7 @@
       "enriched": true,
       "enriched_at": "2026-11-08",
       "post_modified": "2026-07-11",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ad947e37",
@@ -15398,7 +15417,7 @@
       "enriched": true,
       "enriched_at": "2026-12-03",
       "post_modified": "2026-03-12",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "d13f0db3",
@@ -15516,7 +15535,7 @@
       "enriched": true,
       "enriched_at": "2026-12-04",
       "post_modified": "2025-08-16",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "60bea8d5",
@@ -15574,7 +15593,7 @@
       "enriched": true,
       "enriched_at": "2026-12-04",
       "post_modified": "2026-06-09",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -15641,7 +15660,7 @@
       "enriched": true,
       "enriched_at": "2026-11-08",
       "post_modified": "2026-07-18",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "793bac75",
@@ -15757,7 +15776,7 @@
       "enriched": true,
       "enriched_at": "2026-12-04",
       "post_modified": "2026-03-16",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -15842,7 +15861,7 @@
       "enriched": true,
       "enriched_at": "2026-12-04",
       "post_modified": "2025-07-07",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -15942,7 +15961,7 @@
       "enriched": true,
       "enriched_at": "2026-12-04",
       "post_modified": "2025-03-11",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -16009,7 +16028,7 @@
       "enriched": true,
       "enriched_at": "2026-12-05",
       "post_modified": "2026-07-02",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "57bf745e",
@@ -16161,7 +16180,7 @@
       "enriched": true,
       "enriched_at": "2026-10-28",
       "post_modified": "2026-10-16",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "f7c02df8",
@@ -16364,7 +16383,7 @@
       "enriched": true,
       "enriched_at": "2026-10-29",
       "post_modified": "2026-10-16",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "6ee3f620",
@@ -16500,7 +16519,7 @@
       "enriched": true,
       "enriched_at": "2026-12-05",
       "post_modified": "2026-10-20",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -16600,7 +16619,7 @@
       "enriched": true,
       "enriched_at": "2026-11-08",
       "post_modified": "2026-09-05",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "910329f1",
@@ -16710,7 +16729,7 @@
       "enriched": true,
       "enriched_at": "2026-12-05",
       "post_modified": "2026-01-01",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "06fd2531",
@@ -16757,6 +16776,248 @@
       }
     },
     {
+      "id": "mo-ks-il-ok-co-commerce-bank-200-500-checking-bonus-direct-deposit-not-required",
+      "bank": "Commerce Bank",
+      "title": "Commerce Bank $1,000 Checking Bonus – MO, KS, IL OK, CO",
+      "section": "state",
+      "summary": "No targeted language this time.",
+      "doc_url": "https://www.doctorofcredit.com/mo-ks-il-ok-co-commerce-bank-200-500-checking-bonus-direct-deposit-not-required/",
+      "offer_url": "https://www.commercebank.com/personal/2026/W5/1000checking",
+      "bonus_min": 1000,
+      "bonus_max": 1000,
+      "availability": {
+        "nationwide": false,
+        "states": [
+          "MO",
+          "KS",
+          "IL",
+          "OK",
+          "CO"
+        ]
+      },
+      "dd": {
+        "required": true,
+        "amount": 1000,
+        "deadline_days": 60
+      },
+      "pull": "soft",
+      "chexsystems": "Yes, sensitive",
+      "cc_funding": "No credit card funding",
+      "monthly_fee": {
+        "amount": 20,
+        "avoidable": true
+      },
+      "etf": {
+        "amount": 0,
+        "days": null
+      },
+      "household_limit": "One",
+      "expiration": null,
+      "anti_churn_months": null,
+      "additional_requirements": "Direct deposit or 10 debit purchases",
+      "enriched": true,
+      "enriched_at": "2026-12-15",
+      "post_modified": "2021-05-10",
+      "last_seen": "2026-12-15",
+      "conditions": [
+        {
+          "id": "ff83ecb3",
+          "kind": "direct_deposit",
+          "text": "Direct deposit required — amount not listed",
+          "amount": null,
+          "days": null,
+          "count": null,
+          "source": "doc"
+        },
+        {
+          "id": "12ae7dc4",
+          "kind": "other",
+          "text": "Direct deposit or 10 debit purchases",
+          "amount": null,
+          "days": null,
+          "count": null,
+          "source": "doc"
+        },
+        {
+          "id": "352cf587",
+          "kind": "keep_open",
+          "text": "c) Your Commerce Relationship Checking account must be opened and funded by January 29, 2021;",
+          "amount": null,
+          "days": null,
+          "count": null,
+          "source": "doc"
+        },
+        {
+          "id": "fff0ee85",
+          "kind": "balance",
+          "text": "d) 60 days after account opening, the account must have a minimum balance of $2,500 (or the next business day, if 60 days falls on a weekend or bank holiday).",
+          "amount": 2500,
+          "days": null,
+          "count": null,
+          "source": "doc"
+        },
+        {
+          "id": "a4dd3cda",
+          "kind": "fee",
+          "text": "The balance will be verified after all transactions, fees and charges have been applied at the end of daily processing;",
+          "amount": null,
+          "days": null,
+          "count": null,
+          "source": "doc"
+        },
+        {
+          "id": "07781864",
+          "kind": "new_customer",
+          "text": "and e) You must be a new customer, meaning one who has not owned a Commerce Bank deposit account in the 60 days prior to account opening.",
+          "amount": null,
+          "days": null,
+          "count": null,
+          "source": "doc"
+        },
+        {
+          "id": "3b7208cd",
+          "kind": "fee",
+          "text": "To avoid a $20 monthly service fee on the Commerce Relationship Checking account, the primary account holder must maintain a $5,000 average daily balance in that account OR $15,000 in combined Commerce deposit account balances (checking, savings, money market, CDs, and IRAs).",
+          "amount": 20,
+          "days": null,
+          "count": null,
+          "source": "doc"
+        },
+        {
+          "id": "2e9a1b59",
+          "kind": "balance",
+          "text": "There is no minimum balance requirement to earn the APY.",
+          "amount": null,
+          "days": null,
+          "count": null,
+          "source": "doc"
+        },
+        {
+          "id": "b0404010",
+          "kind": "fee",
+          "text": "Fees could reduce earnings on the account.",
+          "amount": null,
+          "days": null,
+          "count": null,
+          "source": "doc"
+        },
+        {
+          "id": "8373e6a1",
+          "kind": "keep_open",
+          "text": "c) Your Commerce Free Checking account must be opened and funded by January 29, 2021;",
+          "amount": null,
+          "days": null,
+          "count": null,
+          "source": "doc"
+        },
+        {
+          "id": "b61e35a5",
+          "kind": "balance",
+          "text": "d) 60 days after account opening, the account must have a minimum balance of $25 (or the next business day, if 60 days falls on a weekend or bank holiday).",
+          "amount": 25,
+          "days": null,
+          "count": null,
+          "source": "doc"
+        },
+        {
+          "id": "48b56b1f",
+          "kind": "direct_deposit",
+          "text": "Open a checking account and set up direct deposit to earn $1,000 when you qualify.",
+          "amount": 1000,
+          "days": null,
+          "count": null,
+          "source": "bank"
+        },
+        {
+          "id": "cc917c81",
+          "kind": "direct_deposit",
+          "text": "Set up direct deposits , totaling $10,000+ per month for 2+ consecutive months by April 5, 2027 .",
+          "amount": 10000,
+          "days": null,
+          "count": null,
+          "source": "bank"
+        },
+        {
+          "id": "e06704f8",
+          "kind": "direct_deposit",
+          "text": "c) Account holder(s) must set up direct deposit and have a total of $10,000+ per month post to the account for two (2) consecutive months by April 5, 2027 .",
+          "amount": 10000,
+          "days": null,
+          "count": null,
+          "source": "bank"
+        },
+        {
+          "id": "6e118070",
+          "kind": "fee",
+          "text": "To avoid a $12 monthly service fee for the Commerce Interest checking account, the primary account holder must have at least one $500 or more direct deposit OR maintain a daily balance of $1,000 during the statement cycle.",
+          "amount": 12,
+          "days": null,
+          "count": null,
+          "source": "bank"
+        },
+        {
+          "id": "22245543",
+          "kind": "fee",
+          "text": "To avoid a $22 monthly service fee for the Commerce Relationship checking account, the primary account holder must maintain a $5,000 average daily balance in that account OR $15,000 in combined Commerce deposit account balances (checking, savings, money market, CDs, and IRAs) during the statement cycle.",
+          "amount": 22,
+          "days": null,
+          "count": null,
+          "source": "bank"
+        },
+        {
+          "id": "f331709a",
+          "kind": "deposit",
+          "text": "Minimum Balance to Avoid Service Charges: $5,000 average daily balance in this account OR $15,000 in combined deposit balances (checking, savings, money market, CD and retail IRA balances).",
+          "amount": 5000,
+          "days": null,
+          "count": null,
+          "source": "bank"
+        },
+        {
+          "id": "fdb4cadb",
+          "kind": "balance",
+          "text": "You must maintain the minimum average daily balance for the monthly cycle.",
+          "amount": null,
+          "days": null,
+          "count": null,
+          "source": "bank"
+        },
+        {
+          "id": "bf9587bc",
+          "kind": "direct_deposit",
+          "text": "Qualifying direct deposits may include a recurring ACH deposit of less than $10,000.00 for payroll, Social Security or other government benefits, or pensions.",
+          "amount": 10000,
+          "days": null,
+          "count": null,
+          "source": "bank"
+        },
+        {
+          "id": "4dff370c",
+          "kind": "direct_deposit",
+          "text": "Minimum Balance to Avoid Service Charges: During the statement cycle you must have at least one direct deposit of $500 or more OR maintain a daily balance of $1,000.",
+          "amount": 500,
+          "days": null,
+          "count": null,
+          "source": "bank"
+        },
+        {
+          "id": "227c4e54",
+          "kind": "balance",
+          "text": "You must maintain the minimum daily balance every day of the monthly cycle.",
+          "amount": null,
+          "days": null,
+          "count": null,
+          "source": "bank"
+        }
+      ],
+      "hold_days": null,
+      "terms": {
+        "status": "ok",
+        "url": "https://www.commercebank.com/personal/2026/W5/1000checking",
+        "fetched_at": "2026-12-15"
+      }
+    },
+    {
       "id": "mo-ks-only-hawthorn-bank-300-checking-bonus",
       "bank": "Hawthorn Bank",
       "title": "Hawthorn Bank $300 – MO, KS – In Branch Only",
@@ -16796,7 +17057,7 @@
       "enriched": true,
       "enriched_at": "2026-12-05",
       "post_modified": "2026-10-01",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -16999,7 +17260,7 @@
       "enriched": true,
       "enriched_at": "2026-11-09",
       "post_modified": "2026-11-03",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "f2eb89f2",
@@ -17064,7 +17325,7 @@
       "enriched": true,
       "enriched_at": "2026-12-06",
       "post_modified": "2026-10-03",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -17207,7 +17468,7 @@
       "enriched": true,
       "enriched_at": "2026-11-30",
       "post_modified": "2026-11-23",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "fd9713c9",
@@ -17300,7 +17561,7 @@
       "enriched": true,
       "enriched_at": "2026-12-06",
       "post_modified": "2026-10-03",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "910329f1",
@@ -17374,7 +17635,7 @@
       "enriched": true,
       "enriched_at": "2026-12-07",
       "post_modified": "2026-11-15",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -17573,7 +17834,7 @@
       "enriched": true,
       "enriched_at": "2026-12-06",
       "post_modified": "2026-08-27",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -17731,7 +17992,7 @@
       "enriched": true,
       "enriched_at": "2026-12-07",
       "post_modified": "2019-07-10",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -17845,7 +18106,7 @@
       "enriched": true,
       "enriched_at": "2026-12-07",
       "post_modified": "2026-07-21",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -17940,7 +18201,7 @@
       "enriched": true,
       "enriched_at": "2026-12-08",
       "post_modified": "2025-09-13",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "f55087ed",
@@ -18140,7 +18401,7 @@
       "enriched": true,
       "enriched_at": "2026-12-08",
       "post_modified": "2026-08-01",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "d2880bec",
@@ -18214,7 +18475,7 @@
       "enriched": true,
       "enriched_at": "2026-12-08",
       "post_modified": "2026-07-08",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "7b8bbfe4",
@@ -18362,7 +18623,7 @@
       "enriched": true,
       "enriched_at": "2026-11-09",
       "post_modified": "2021-11-18",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -18471,7 +18732,7 @@
       "enriched": true,
       "enriched_at": "2026-12-08",
       "post_modified": "2026-08-23",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -18565,7 +18826,7 @@
       "enriched": true,
       "enriched_at": "2026-12-10",
       "post_modified": "2026-01-11",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -18653,7 +18914,7 @@
       "enriched": true,
       "enriched_at": "2026-12-08",
       "post_modified": "2025-10-03",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -18720,7 +18981,7 @@
       "enriched": true,
       "enriched_at": "2026-11-10",
       "post_modified": "2026-11-05",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -18856,7 +19117,7 @@
       "enriched": true,
       "enriched_at": "2026-12-10",
       "post_modified": "2025-02-03",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "3612ad57",
@@ -18965,7 +19226,7 @@
       "enriched": true,
       "enriched_at": "2026-12-10",
       "post_modified": "2026-07-17",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "1d0e2d7e",
@@ -19049,7 +19310,7 @@
       "enriched": true,
       "enriched_at": "2026-12-10",
       "post_modified": "2026-09-03",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -19170,7 +19431,7 @@
       "enriched": true,
       "enriched_at": "2026-12-10",
       "post_modified": "2026-07-01",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -19270,7 +19531,7 @@
       "enriched": true,
       "enriched_at": "2026-12-11",
       "post_modified": "2026-09-08",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "7b8bbfe4",
@@ -19346,7 +19607,7 @@
       "enriched": true,
       "enriched_at": "2026-12-11",
       "post_modified": "2026-09-08",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "57bf745e",
@@ -19426,7 +19687,7 @@
       "enriched": true,
       "enriched_at": "2026-12-11",
       "post_modified": "2026-08-11",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "6ee3f620",
@@ -19528,7 +19789,7 @@
       "enriched": true,
       "enriched_at": "2026-12-11",
       "post_modified": "2026-09-29",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ec041681",
@@ -19625,7 +19886,7 @@
       "enriched": true,
       "enriched_at": "2026-12-11",
       "post_modified": "2026-10-01",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "fd9713c9",
@@ -19713,7 +19974,7 @@
       "enriched": true,
       "enriched_at": "2026-11-09",
       "post_modified": "2026-05-13",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "57bf745e",
@@ -19807,7 +20068,7 @@
       "enriched": true,
       "enriched_at": "2026-12-12",
       "post_modified": "2024-04-23",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "2d381ace",
@@ -19898,7 +20159,7 @@
       "enriched": true,
       "enriched_at": "2026-12-12",
       "post_modified": "2021-04-27",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -19988,7 +20249,7 @@
       "enriched": true,
       "enriched_at": "2026-11-09",
       "post_modified": "2026-06-06",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "a4a41dc8",
@@ -20095,7 +20356,7 @@
       "enriched": true,
       "enriched_at": "2026-12-12",
       "post_modified": "2026-08-26",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "4b14516c",
@@ -20184,7 +20445,7 @@
       "enriched": true,
       "enriched_at": "2026-11-30",
       "post_modified": "2026-11-21",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "910329f1",
@@ -20288,7 +20549,7 @@
       "enriched": true,
       "enriched_at": "2026-12-12",
       "post_modified": "2026-06-03",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "81f95ca9",
@@ -20361,7 +20622,7 @@
       "enriched": true,
       "enriched_at": "2026-12-12",
       "post_modified": "2026-06-10",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -20497,7 +20758,7 @@
       "enriched": true,
       "enriched_at": "2026-12-13",
       "post_modified": "2026-07-11",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -20616,7 +20877,7 @@
       "enriched": true,
       "enriched_at": "2026-12-13",
       "post_modified": "2026-10-30",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "0fc499ac",
@@ -20726,7 +20987,7 @@
       "enriched": true,
       "enriched_at": "2026-12-13",
       "post_modified": "2026-05-26",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "96a4c55b",
@@ -20817,7 +21078,7 @@
       "enriched": true,
       "enriched_at": "2026-12-14",
       "post_modified": "2024-01-18",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "6ee3f620",
@@ -20899,7 +21160,7 @@
       "enriched": true,
       "enriched_at": "2026-10-28",
       "post_modified": "2026-10-25",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -21000,7 +21261,7 @@
       "enriched": true,
       "enriched_at": "2026-11-09",
       "post_modified": "2026-10-30",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "fefb5530",
@@ -21113,7 +21374,7 @@
       "enriched": true,
       "enriched_at": "2026-12-14",
       "post_modified": "2026-09-30",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -21278,9 +21539,9 @@
       "anti_churn_months": null,
       "additional_requirements": "Unknown",
       "enriched": true,
-      "enriched_at": "2026-10-16",
+      "enriched_at": "2026-12-15",
       "post_modified": "2026-06-06",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -21431,7 +21692,7 @@
       "enriched": true,
       "enriched_at": "2026-12-14",
       "post_modified": "2026-10-14",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -21590,7 +21851,7 @@
       "enriched": true,
       "enriched_at": "2026-10-16",
       "post_modified": "2026-04-27",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "abe47aa4",
@@ -21685,7 +21946,7 @@
       "enriched": true,
       "enriched_at": "2026-12-14",
       "post_modified": "2026-10-10",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -21768,7 +22029,7 @@
       "enriched": true,
       "enriched_at": "2026-11-10",
       "post_modified": "2026-10-25",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [],
       "hold_days": null,
       "terms": {
@@ -21816,7 +22077,7 @@
       "enriched": true,
       "enriched_at": "2026-10-16",
       "post_modified": "2026-09-01",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "910329f1",
@@ -21893,7 +22154,7 @@
       "enriched": true,
       "enriched_at": "2026-10-17",
       "post_modified": "2026-07-21",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -22023,7 +22284,7 @@
       "enriched": true,
       "enriched_at": "2026-10-16",
       "post_modified": "2026-07-02",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -22106,7 +22367,7 @@
       "enriched": true,
       "enriched_at": "2026-11-10",
       "post_modified": "2026-01-01",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "6ee3f620",
@@ -22197,7 +22458,7 @@
       "enriched": true,
       "enriched_at": "2026-10-17",
       "post_modified": "2026-08-05",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ce3eb78b",
@@ -22563,7 +22824,7 @@
       "enriched": true,
       "enriched_at": "2026-11-10",
       "post_modified": "2026-06-03",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "48f22df7",
@@ -22655,7 +22916,7 @@
       "enriched": true,
       "enriched_at": "2026-10-17",
       "post_modified": "2026-04-30",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -22702,173 +22963,6 @@
       }
     },
     {
-      "id": "pima-county-az-truwest-credit-union-250-checking-bonus",
-      "bank": "TruWest Credit Union",
-      "title": "TruWest Credit Union – $500 – AZ, TX – Select Counties",
-      "section": "regional",
-      "summary": "Must live, work or worship in one of the following counties: Maricopa, Pinal, Pima or Yavapai County, AZ, Travis or Williamson County, TX.",
-      "doc_url": "https://www.doctorofcredit.com/pima-county-az-truwest-credit-union-250-checking-bonus/",
-      "offer_url": "https://truwest.org/accounts/checking-accounts/",
-      "bonus_min": 500,
-      "bonus_max": 500,
-      "availability": {
-        "nationwide": false,
-        "states": [
-          "AZ",
-          "TX"
-        ]
-      },
-      "dd": {
-        "required": false,
-        "amount": null,
-        "deadline_days": 60
-      },
-      "pull": "hard",
-      "chexsystems": "Unknown",
-      "cc_funding": "Can fund up to $5,000 with a credit card",
-      "monthly_fee": {
-        "amount": 0,
-        "avoidable": true
-      },
-      "etf": {
-        "amount": 10,
-        "days": 90
-      },
-      "household_limit": "None listed",
-      "expiration": null,
-      "anti_churn_months": null,
-      "additional_requirements": "None",
-      "enriched": true,
-      "enriched_at": "2026-10-17",
-      "post_modified": "2026-09-21",
-      "last_seen": "2026-11-30",
-      "conditions": [
-        {
-          "id": "910329f1",
-          "kind": "keep_open",
-          "text": "Account must be kept open for 90 days",
-          "amount": null,
-          "days": 90,
-          "count": null,
-          "source": "doc"
-        },
-        {
-          "id": "ad947e37",
-          "kind": "fee",
-          "text": "$10 early account termination fee",
-          "amount": 10,
-          "days": null,
-          "count": null,
-          "source": "doc"
-        },
-        {
-          "id": "620ed346",
-          "kind": "deposit",
-          "text": "Must be a TruWest member with a minimum of $5 deposit for $250.",
-          "amount": 5,
-          "days": null,
-          "count": null,
-          "source": "doc"
-        },
-        {
-          "id": "2959b280",
-          "kind": "direct_deposit",
-          "text": "Must have a TruWest checking account with $500 aggregate in direct deposits effective within 60 days after opening account.",
-          "amount": 500,
-          "days": 60,
-          "count": null,
-          "source": "doc"
-        },
-        {
-          "id": "02ae3b48",
-          "kind": "direct_deposit",
-          "text": "$250 will be deposited into new member’s checking account after first direct deposit, within 60 days of account opening.",
-          "amount": 250,
-          "days": 60,
-          "count": null,
-          "source": "doc"
-        },
-        {
-          "id": "dc85477e",
-          "kind": "direct_deposit",
-          "text": "If member does not have an initiated direct deposit within 60 days of account opening, member is ineligible for the Promotion.TruWest membership not required for entries.",
-          "amount": null,
-          "days": 60,
-          "count": null,
-          "source": "doc"
-        },
-        {
-          "id": "4dd29060",
-          "kind": "direct_deposit",
-          "text": "Set up $500+ in qualifying direct deposits",
-          "amount": 500,
-          "days": null,
-          "count": null,
-          "source": "bank"
-        },
-        {
-          "id": "8b96f299",
-          "kind": "direct_deposit",
-          "text": "Keep your Bill Pay and Direct Deposit settings as they are",
-          "amount": null,
-          "days": null,
-          "count": null,
-          "source": "bank"
-        },
-        {
-          "id": "54e337ff",
-          "kind": "direct_deposit",
-          "text": "$500 in qualifying direct deposits into your Rewards Checking Account",
-          "amount": 500,
-          "days": null,
-          "count": null,
-          "source": "bank"
-        },
-        {
-          "id": "0a3539f0",
-          "kind": "deposit",
-          "text": "Must be a TruWest member with a minimum $5 opening deposit and continuing balance.",
-          "amount": 5,
-          "days": null,
-          "count": null,
-          "source": "bank"
-        },
-        {
-          "id": "a6436350",
-          "kind": "direct_deposit",
-          "text": "A qualifying direct deposit is a recurring electronic deposit, made through the Automated Clearing House (ACH) network, of at least $500 aggregate per month in payroll, pension, government benefits (such as Social Security) funds or other regular monthly income by a member’s employer, the government, or an outside agency.",
-          "amount": 500,
-          "days": null,
-          "count": null,
-          "source": "bank"
-        },
-        {
-          "id": "9148c4d4",
-          "kind": "deposit",
-          "text": "Must be a TruWest primary member with a minimum $5 opening deposit and continuing balance.",
-          "amount": 5,
-          "days": null,
-          "count": null,
-          "source": "bank"
-        },
-        {
-          "id": "986d7af3",
-          "kind": "deposit",
-          "text": "Minimum $5 membership deposit and continuing balance required for membership.",
-          "amount": 5,
-          "days": null,
-          "count": null,
-          "source": "bank"
-        }
-      ],
-      "hold_days": 90,
-      "terms": {
-        "status": "ok",
-        "url": "https://truwest.org/accounts/checking-accounts/",
-        "fetched_at": "2026-11-18"
-      }
-    },
-    {
       "id": "pnc-up-to-250-400-checking-bonus",
       "bank": "PNC",
       "title": "PNC $200/$400 Checking Bonus",
@@ -22905,7 +22999,7 @@
       "enriched": true,
       "enriched_at": "2026-11-10",
       "post_modified": "2026-09-03",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "d2880bec",
@@ -22963,7 +23057,7 @@
     {
       "id": "pnc-up-to-500-business-checking-bonus-al-dc-de-fl-ga-il-in-ky-md-mi-mo-nc-nj-ny-oh-pa-sc-va-wi-and-wv",
       "bank": "PNC",
-      "title": "PNC $200/$500 Business Checking AL, DC, DE, FL, GA, IL, IN, KY, MD, MI, MO, NC, NJ, NY, OH, PA, SC, VA, WI and WV",
+      "title": "PNC $200/$500 Business Checking AL, DC, DE, FL, GA, IL, IN, KY, MD, MI, MO, NC, NJ, NY, OH, PA, SC, VA, WI, TN, and WV",
       "section": "business",
       "summary": "Not nationwide like the personal bonus unfortunately. They have offered a $300 bonus in the past, but that hasn’t been available for some time. It’s also now easier to keep the account fee free and because of that we’ve added it back to this list. In some states this is now $500.",
       "doc_url": "https://www.doctorofcredit.com/pnc-up-to-500-business-checking-bonus-al-dc-de-fl-ga-il-in-ky-md-mi-mo-nc-nj-ny-oh-pa-sc-va-wi-and-wv/",
@@ -22992,6 +23086,7 @@
           "SC",
           "VA",
           "WI",
+          "TN",
           "WV"
         ]
       },
@@ -23018,7 +23113,7 @@
       "enriched": true,
       "enriched_at": "2026-11-11",
       "post_modified": "2026-10-07",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "57bf745e",
@@ -23130,7 +23225,7 @@
       "enriched": true,
       "enriched_at": "2026-11-11",
       "post_modified": "2025-06-23",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -23243,7 +23338,7 @@
       "enriched": true,
       "enriched_at": "2026-11-11",
       "post_modified": "2026-06-02",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "4b37fbe2",
@@ -23292,6 +23387,104 @@
         }
       ],
       "hold_days": null,
+      "terms": {
+        "status": "none",
+        "url": null,
+        "fetched_at": null
+      }
+    },
+    {
+      "id": "rakuten-alliant-credit-union-100-10000-checking-bonus",
+      "bank": "Alliant Credit Union",
+      "title": "Alliant Credit Union $100-$400",
+      "section": "checking",
+      "summary": "This bonus is offered via Rakuten.",
+      "doc_url": "https://www.doctorofcredit.com/rakuten-alliant-credit-union-100-10000-checking-bonus/",
+      "offer_url": null,
+      "bonus_min": 100,
+      "bonus_max": 400,
+      "availability": {
+        "nationwide": true,
+        "states": []
+      },
+      "dd": {
+        "required": true,
+        "amount": 500,
+        "deadline_days": 30
+      },
+      "pull": "soft",
+      "chexsystems": "Yes, some reports of chexsystems sensitivity in the comments but lots approved as well",
+      "cc_funding": "No credit card funding",
+      "monthly_fee": null,
+      "etf": {
+        "amount": 10,
+        "days": 90
+      },
+      "household_limit": "None",
+      "expiration": null,
+      "anti_churn_months": null,
+      "additional_requirements": "None",
+      "enriched": true,
+      "enriched_at": "2026-12-15",
+      "post_modified": "2026-12-14",
+      "last_seen": "2026-12-15",
+      "conditions": [
+        {
+          "id": "c9ca6d4c",
+          "kind": "direct_deposit",
+          "text": "Direct deposit of $500",
+          "amount": 500,
+          "days": 30,
+          "count": null,
+          "source": "doc"
+        },
+        {
+          "id": "910329f1",
+          "kind": "keep_open",
+          "text": "Account must be kept open for 90 days",
+          "amount": null,
+          "days": 90,
+          "count": null,
+          "source": "doc"
+        },
+        {
+          "id": "ad947e37",
+          "kind": "fee",
+          "text": "$10 early account termination fee",
+          "amount": 10,
+          "days": null,
+          "count": null,
+          "source": "doc"
+        },
+        {
+          "id": "c3477546",
+          "kind": "direct_deposit",
+          "text": "Cash Back is only available for new Alliant members (one Cash Back offer per account) who click through the Rakuten link and apply for, and open, one new Alliant Credit Union Checking account and complete a Direct Deposit in the amount of $500+ into the new Alliant Checking account within 30 days of clicking the Rakuten link.",
+          "amount": 500,
+          "days": 30,
+          "count": null,
+          "source": "doc"
+        },
+        {
+          "id": "35630e79",
+          "kind": "direct_deposit",
+          "text": "Direct Deposits are defined as coming from an employer or government agency.",
+          "amount": null,
+          "days": null,
+          "count": null,
+          "source": "doc"
+        },
+        {
+          "id": "cf22135e",
+          "kind": "direct_deposit",
+          "text": "The following do not constitute Direct Deposit activity: check deposits, peer-to-peer transfers (e.g., transfers from PayPal, Venmo, etc.), merchant transactions (e.g., transactions from PayPal, Stripe, Square, etc.), and bank ACH funds transfers and wire transfers from external accounts, or are non-recurring in nature (e.g., IRS tax refunds).",
+          "amount": null,
+          "days": null,
+          "count": null,
+          "source": "doc"
+        }
+      ],
+      "hold_days": 90,
       "terms": {
         "status": "none",
         "url": null,
@@ -23351,7 +23544,7 @@
       "enriched": true,
       "enriched_at": "2026-10-18",
       "post_modified": "2026-03-23",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -23485,7 +23678,7 @@
       "enriched": true,
       "enriched_at": "2026-10-23",
       "post_modified": "2026-10-22",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "d1e988c5",
@@ -23576,7 +23769,7 @@
       "enriched": true,
       "enriched_at": "2026-11-11",
       "post_modified": "2026-05-23",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "05564d0c",
@@ -23629,7 +23822,7 @@
       "enriched": true,
       "enriched_at": "2026-11-11",
       "post_modified": "2026-08-28",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -23750,7 +23943,7 @@
       "enriched": true,
       "enriched_at": "2026-10-19",
       "post_modified": "2026-07-08",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -23979,7 +24172,7 @@
       "enriched": true,
       "enriched_at": "2026-10-18",
       "post_modified": "2026-07-18",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -24080,7 +24273,7 @@
       "enriched": true,
       "enriched_at": "2026-11-12",
       "post_modified": "2026-11-12",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -24243,7 +24436,7 @@
       "enriched": true,
       "enriched_at": "2026-10-18",
       "post_modified": "2026-09-30",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "57bf745e",
@@ -24425,7 +24618,7 @@
       "enriched": true,
       "enriched_at": "2026-10-18",
       "post_modified": "2026-10-01",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -24548,7 +24741,7 @@
       "enriched": true,
       "enriched_at": "2026-10-28",
       "post_modified": "2026-10-19",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -24738,7 +24931,7 @@
       "enriched": true,
       "enriched_at": "2026-10-20",
       "post_modified": "2026-10-10",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "7212e3cf",
@@ -24810,7 +25003,7 @@
       "enriched": true,
       "enriched_at": "2026-11-12",
       "post_modified": "2026-07-17",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "f0d073cb",
@@ -25011,7 +25204,7 @@
       "enriched": true,
       "enriched_at": "2026-10-19",
       "post_modified": "2026-09-01",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "d2880bec",
@@ -25151,7 +25344,7 @@
       "enriched": true,
       "enriched_at": "2026-11-12",
       "post_modified": "2016-07-06",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [],
       "hold_days": null,
       "terms": {
@@ -25197,7 +25390,7 @@
       "enriched": true,
       "enriched_at": "2026-10-19",
       "post_modified": "2026-03-27",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ce3eb78b",
@@ -25272,7 +25465,7 @@
       "enriched": true,
       "enriched_at": "2026-10-20",
       "post_modified": "2026-07-22",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -25354,7 +25547,7 @@
       "enriched": true,
       "enriched_at": "2026-10-29",
       "post_modified": "2026-10-25",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "3746069c",
@@ -25493,7 +25686,7 @@
       "enriched": true,
       "enriched_at": "2026-10-20",
       "post_modified": "2026-03-10",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "7b8bbfe4",
@@ -25578,7 +25771,7 @@
       "enriched": true,
       "enriched_at": "2026-11-12",
       "post_modified": "2026-06-03",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "910329f1",
@@ -25789,7 +25982,7 @@
       "enriched": true,
       "enriched_at": "2026-10-20",
       "post_modified": "2023-10-16",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -25955,7 +26148,7 @@
       "enriched": true,
       "enriched_at": "2026-10-20",
       "post_modified": "2026-10-10",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "f7c02df8",
@@ -26103,7 +26296,7 @@
       "enriched": true,
       "enriched_at": "2026-10-22",
       "post_modified": "2026-01-20",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "48f22df7",
@@ -26182,7 +26375,7 @@
       "enriched": true,
       "enriched_at": "2026-10-21",
       "post_modified": "2026-03-22",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -26253,7 +26446,7 @@
       "enriched": true,
       "enriched_at": "2026-10-21",
       "post_modified": "2026-10-13",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -26369,7 +26562,7 @@
       "enriched": true,
       "enriched_at": "2026-11-12",
       "post_modified": "2026-10-03",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "2418bab6",
@@ -26524,7 +26717,7 @@
       "enriched": true,
       "enriched_at": "2026-11-13",
       "post_modified": "2026-11-11",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -26700,7 +26893,7 @@
       "enriched": true,
       "enriched_at": "2026-11-13",
       "post_modified": "2025-11-04",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "aadb2dfd",
@@ -26912,7 +27105,7 @@
       "enriched": true,
       "enriched_at": "2026-10-22",
       "post_modified": "2026-07-15",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "d2880bec",
@@ -27008,7 +27201,7 @@
       "enriched": true,
       "enriched_at": "2026-10-24",
       "post_modified": "2026-09-19",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -27095,7 +27288,7 @@
       "enriched": true,
       "enriched_at": "2026-10-22",
       "post_modified": "2026-10-09",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -27182,7 +27375,7 @@
       "enriched": true,
       "enriched_at": "2026-10-22",
       "post_modified": "2026-08-15",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "6ee3f620",
@@ -27269,7 +27462,7 @@
       "enriched": true,
       "enriched_at": "2026-10-23",
       "post_modified": "2026-08-15",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "6ee3f620",
@@ -27355,7 +27548,7 @@
       "enriched": true,
       "enriched_at": "2026-10-24",
       "post_modified": "2026-03-27",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -27500,7 +27693,7 @@
       "enriched": true,
       "enriched_at": "2026-10-23",
       "post_modified": "2023-06-26",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "7c219093",
@@ -27607,7 +27800,7 @@
       "enriched": true,
       "enriched_at": "2026-10-24",
       "post_modified": "2026-01-12",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -27683,7 +27876,7 @@
       "enriched": true,
       "enriched_at": "2026-10-24",
       "post_modified": "2026-07-11",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "0cb9883d",
@@ -27813,7 +28006,7 @@
       "enriched": true,
       "enriched_at": "2026-10-24",
       "post_modified": "2022-07-19",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -27940,7 +28133,7 @@
       "enriched": true,
       "enriched_at": "2026-10-25",
       "post_modified": "2026-07-04",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "3612ad57",
@@ -28076,7 +28269,7 @@
       "enriched": true,
       "enriched_at": "2026-10-25",
       "post_modified": "2026-09-01",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -28160,7 +28353,7 @@
       "enriched": true,
       "enriched_at": "2026-12-02",
       "post_modified": "2026-11-28",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "60349ba0",
@@ -28225,7 +28418,7 @@
       "enriched": true,
       "enriched_at": "2026-11-13",
       "post_modified": "2026-11-10",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [],
       "hold_days": null,
       "terms": {
@@ -28268,7 +28461,7 @@
       "enriched": true,
       "enriched_at": "2026-11-13",
       "post_modified": "2026-11-10",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -28342,7 +28535,7 @@
       "enriched": true,
       "enriched_at": "2026-11-13",
       "post_modified": "2026-09-06",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "2c918ae5",
@@ -28437,7 +28630,7 @@
       "enriched": true,
       "enriched_at": "2026-10-25",
       "post_modified": "2026-10-12",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -28565,7 +28758,7 @@
       "enriched": true,
       "enriched_at": "2026-10-26",
       "post_modified": "2022-01-05",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "3612ad57",
@@ -28665,7 +28858,7 @@
       "enriched": true,
       "enriched_at": "2026-10-25",
       "post_modified": "2026-03-28",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "f7c02df8",
@@ -28752,7 +28945,7 @@
       "enriched": true,
       "enriched_at": "2026-10-26",
       "post_modified": "2025-11-15",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ce3eb78b",
@@ -28838,7 +29031,7 @@
       "enriched": true,
       "enriched_at": "2026-10-29",
       "post_modified": "2026-06-05",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "abe47aa4",
@@ -28983,7 +29176,7 @@
       "enriched": true,
       "enriched_at": "2026-10-26",
       "post_modified": "2025-07-08",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -29077,7 +29270,7 @@
       "enriched": true,
       "enriched_at": "2026-10-29",
       "post_modified": "2026-10-19",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "06fd2531",
@@ -29144,7 +29337,7 @@
       "enriched": true,
       "enriched_at": "2026-11-14",
       "post_modified": "2026-09-22",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "910329f1",
@@ -29229,7 +29422,7 @@
       "enriched": true,
       "enriched_at": "2026-10-29",
       "post_modified": "2019-10-07",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -29305,7 +29498,7 @@
       "enriched": true,
       "enriched_at": "2026-10-30",
       "post_modified": "2020-10-27",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "dc43ed80",
@@ -29458,7 +29651,7 @@
       "enriched": true,
       "enriched_at": "2026-10-30",
       "post_modified": "2026-09-12",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "d2880bec",
@@ -29620,7 +29813,7 @@
       "enriched": true,
       "enriched_at": "2026-11-14",
       "post_modified": "2026-10-07",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "9b744c77",
@@ -29678,7 +29871,7 @@
       "enriched": true,
       "enriched_at": "2026-11-14",
       "post_modified": "2022-02-08",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "conditions": [
         {
           "id": "57bf745e",
