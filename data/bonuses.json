@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:33:14+00:00",
+  "generated_at": "2026-12-16T05:12:16+00:00",
   "source": "https://www.doctorofcredit.com/best-bank-account-bonuses/",
   "bonuses": [
     {
@@ -39,7 +39,7 @@
       "enriched": true,
       "enriched_at": "2026-10-30",
       "post_modified": "2023-02-26",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "3612ad57",
@@ -91,7 +91,7 @@
       "terms": {
         "status": "ok",
         "url": "https://share.affinityfcu.org/zone/microsite?journey.campaign_id=7134729748330288377",
-        "fetched_at": "2026-11-15"
+        "fetched_at": "2026-12-16"
       }
     },
     {
@@ -128,7 +128,7 @@
       "enriched": true,
       "enriched_at": "2026-10-30",
       "post_modified": "2026-09-17",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "5a0110d9",
@@ -189,7 +189,7 @@
       "terms": {
         "status": "ok",
         "url": "https://www.americanexpress.com/en-us/business/checking/",
-        "fetched_at": "2026-11-15"
+        "fetched_at": "2026-12-16"
       }
     },
     {
@@ -233,7 +233,7 @@
       "enriched": true,
       "enriched_at": "2026-11-15",
       "post_modified": "2026-11-02",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -334,7 +334,7 @@
       "enriched": true,
       "enriched_at": "2026-10-31",
       "post_modified": "2025-11-12",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "57bf745e",
@@ -404,7 +404,7 @@
       "terms": {
         "status": "ok",
         "url": "https://www.axosbank.com/basicbusinesschecking",
-        "fetched_at": "2026-11-15"
+        "fetched_at": "2026-12-16"
       }
     },
     {
@@ -454,7 +454,7 @@
       "enriched": true,
       "enriched_at": "2026-11-15",
       "post_modified": "2026-10-04",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -647,7 +647,7 @@
       "enriched": true,
       "enriched_at": "2026-11-15",
       "post_modified": "2026-06-13",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -763,7 +763,7 @@
       "enriched": true,
       "enriched_at": "2026-11-15",
       "post_modified": "2026-10-13",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "910329f1",
@@ -895,7 +895,7 @@
       "enriched": true,
       "enriched_at": "2026-11-15",
       "post_modified": "2026-09-20",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -997,7 +997,7 @@
       "enriched": true,
       "enriched_at": "2026-11-16",
       "post_modified": "2026-03-02",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -1084,7 +1084,7 @@
       "enriched": true,
       "enriched_at": "2026-11-16",
       "post_modified": "2026-06-03",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -1223,7 +1223,7 @@
       "enriched": true,
       "enriched_at": "2026-11-16",
       "post_modified": "2024-08-20",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -1317,7 +1317,7 @@
       "enriched": true,
       "enriched_at": "2026-11-16",
       "post_modified": "2026-11-02",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -1409,7 +1409,7 @@
       "enriched": true,
       "enriched_at": "2026-10-31",
       "post_modified": "2026-10-02",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "d2880bec",
@@ -1457,6 +1457,15 @@
           "source": "bank"
         },
         {
+          "id": "d31329eb",
+          "kind": "fee",
+          "text": "Effective February 19, 2027, the monthly fee will be $15.",
+          "amount": 15,
+          "days": null,
+          "count": null,
+          "source": "bank"
+        },
+        {
           "id": "5a64ea9f",
           "kind": "new_customer",
           "text": "Only new checking customers can take advantage of this offer.",
@@ -1477,9 +1486,9 @@
       ],
       "hold_days": null,
       "terms": {
-        "status": "blocked",
+        "status": "ok",
         "url": "https://promotions.bankofamerica.com/en/offers/chooseyourchecking500100",
-        "fetched_at": "2026-11-15"
+        "fetched_at": "2026-12-16"
       }
     },
     {
@@ -1516,7 +1525,7 @@
       "enriched": true,
       "enriched_at": "2026-10-31",
       "post_modified": "2026-09-27",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "9fd72d4a",
@@ -1602,9 +1611,9 @@
       ],
       "hold_days": null,
       "terms": {
-        "status": "blocked",
+        "status": "ok",
         "url": "https://promotions.bankofamerica.com/smallbusiness/biz2toffer",
-        "fetched_at": "2026-11-15"
+        "fetched_at": "2026-12-16"
       }
     },
     {
@@ -1641,7 +1650,7 @@
       "enriched": true,
       "enriched_at": "2026-11-06",
       "post_modified": "2026-11-04",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "56c90995",
@@ -1906,7 +1915,7 @@
       "enriched": true,
       "enriched_at": "2026-10-31",
       "post_modified": "2026-10-03",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "b4ac7db3",
@@ -2021,7 +2030,7 @@
       "terms": {
         "status": "ok",
         "url": "https://www.bluevine.com/partner/nw300-checking",
-        "fetched_at": "2026-11-15"
+        "fetched_at": "2026-12-16"
       }
     },
     {
@@ -2060,7 +2069,7 @@
       "enriched": true,
       "enriched_at": "2026-11-16",
       "post_modified": "2026-06-16",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "88bf6024",
@@ -2131,7 +2140,7 @@
       "enriched": true,
       "enriched_at": "2026-11-17",
       "post_modified": "2026-09-12",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "57bf745e",
@@ -2219,7 +2228,7 @@
       "enriched": true,
       "enriched_at": "2026-11-17",
       "post_modified": "2026-07-18",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -2340,7 +2349,7 @@
       "enriched": true,
       "enriched_at": "2026-11-17",
       "post_modified": "2026-10-01",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -2416,7 +2425,7 @@
       "enriched": true,
       "enriched_at": "2026-11-17",
       "post_modified": "2026-08-15",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "f55087ed",
@@ -2498,7 +2507,7 @@
       "enriched": true,
       "enriched_at": "2026-11-17",
       "post_modified": "2026-05-08",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -2682,7 +2691,7 @@
       "enriched": true,
       "enriched_at": "2026-11-18",
       "post_modified": "2024-07-08",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -2921,7 +2930,7 @@
       "enriched": true,
       "enriched_at": "2026-11-30",
       "post_modified": "2026-08-12",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "06fd2531",
@@ -3033,7 +3042,7 @@
       "enriched": true,
       "enriched_at": "2026-11-30",
       "post_modified": "2026-08-12",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "06fd2531",
@@ -3145,7 +3154,7 @@
       "enriched": true,
       "enriched_at": "2026-11-18",
       "post_modified": "2023-01-10",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -3245,7 +3254,7 @@
       "enriched": true,
       "enriched_at": "2026-11-18",
       "post_modified": "2026-04-20",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -3309,7 +3318,7 @@
       "enriched": true,
       "enriched_at": "2026-11-19",
       "post_modified": "2026-06-17",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -3382,7 +3391,7 @@
       "enriched": true,
       "enriched_at": "2026-11-19",
       "post_modified": "2026-06-17",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -3458,7 +3467,7 @@
       "enriched": true,
       "enriched_at": "2026-11-19",
       "post_modified": "2026-03-27",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -3525,7 +3534,7 @@
       "enriched": true,
       "enriched_at": "2026-11-19",
       "post_modified": "2026-01-11",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -3628,7 +3637,7 @@
       "enriched": true,
       "enriched_at": "2026-11-19",
       "post_modified": "2025-07-21",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "910329f1",
@@ -3737,7 +3746,7 @@
       "enriched": true,
       "enriched_at": "2026-11-20",
       "post_modified": "2026-10-02",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -3831,7 +3840,7 @@
       "enriched": true,
       "enriched_at": "2026-11-20",
       "post_modified": "2026-10-02",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -3968,7 +3977,7 @@
       "enriched": true,
       "enriched_at": "2026-11-01",
       "post_modified": "2026-09-11",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "32a824fc",
@@ -4029,7 +4038,7 @@
       "terms": {
         "status": "ok",
         "url": "https://www.capitalone.com/bank/bonus1500/",
-        "fetched_at": "2026-11-15"
+        "fetched_at": "2026-12-16"
       }
     },
     {
@@ -4069,7 +4078,7 @@
       "enriched": true,
       "enriched_at": "2026-11-01",
       "post_modified": "2026-03-10",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "06fd2531",
@@ -4117,18 +4126,36 @@
           "source": "doc"
         },
         {
-          "id": "1b86d92f",
+          "id": "38f13e6d",
           "kind": "deposit",
-          "text": "Deposit at least $5,000 from non-Capital One accounts within 30 days of account opening.",
+          "text": "Deposit at least $5,000 from non-Capital One bank accounts within 30 days.",
           "amount": 5000,
           "days": 30,
           "count": null,
           "source": "bank"
         },
         {
-          "id": "337e6a32",
+          "id": "efc9e974",
           "kind": "balance",
-          "text": "Maintain the minimum required end of day balance for at least 60 days during the first 90 days of account opening.",
+          "text": "Maintain the required minimum balance for 60 of the first 90 days.",
+          "amount": null,
+          "days": null,
+          "count": null,
+          "source": "bank"
+        },
+        {
+          "id": "2ce1c53f",
+          "kind": "transactions",
+          "text": "Make 10 qualifying electronic transactions within 90 days.",
+          "amount": null,
+          "days": 90,
+          "count": 10,
+          "source": "bank"
+        },
+        {
+          "id": "5506419d",
+          "kind": "transactions",
+          "text": "Make purchases, access cash and manage your cash flow with your business card.",
           "amount": null,
           "days": null,
           "count": null,
@@ -4139,7 +4166,7 @@
       "terms": {
         "status": "ok",
         "url": "https://www.capitalone.com/small-business/bank/bizchecking500/",
-        "fetched_at": "2026-11-15"
+        "fetched_at": "2026-12-16"
       }
     },
     {
@@ -4179,7 +4206,7 @@
       "enriched": true,
       "enriched_at": "2026-11-01",
       "post_modified": "2026-05-17",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "28775906",
@@ -4195,7 +4222,7 @@
       "terms": {
         "status": "ok",
         "url": "https://www.chase.com/business/banking/checking-offer",
-        "fetched_at": "2026-11-15"
+        "fetched_at": "2026-12-16"
       }
     },
     {
@@ -4235,7 +4262,7 @@
       "enriched": true,
       "enriched_at": "2026-11-01",
       "post_modified": "2026-08-20",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "6ee3f620",
@@ -4291,7 +4318,7 @@
       "enriched": true,
       "enriched_at": "2026-11-02",
       "post_modified": "2026-10-30",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "f7c02df8",
@@ -4316,7 +4343,7 @@
       "terms": {
         "status": "ok",
         "url": "https://banking.citi.com/cbol/OM/checking/enhanced-direct-deposit-offer/default.htm?BT_TX=1&ProspectID=45A3B47DEC24426BB847622BFFE3A444",
-        "fetched_at": "2026-11-15"
+        "fetched_at": "2026-12-16"
       }
     },
     {
@@ -4356,7 +4383,7 @@
       "enriched": true,
       "enriched_at": "2026-11-02",
       "post_modified": "2026-10-30",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "f7c02df8",
@@ -4381,7 +4408,7 @@
       "terms": {
         "status": "error",
         "url": "https://banking.citi.com/cbol/checking/tiered/default.htm?venue=GoogleBR&cmp=knc_acquire_2207_BAUCHK_Multi_Google_BR&gclid=Cj0KCQjw27mhBhC9ARIsAIFsETF6eGwWVjwKlkdph7xlIEEuASamm3vH1V4huLyb9THTOrl19LLovZsaAqOFEALw_wcB&gclsrc=aw.ds&BT_TX=1&ProspectID=4C57CC7F2B114FAA81C235424EA5A370",
-        "fetched_at": "2026-11-15"
+        "fetched_at": "2026-12-16"
       }
     },
     {
@@ -4420,7 +4447,7 @@
       "enriched": true,
       "enriched_at": "2026-11-20",
       "post_modified": "2025-07-08",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "8a7d1bed",
@@ -4516,7 +4543,7 @@
       "enriched": true,
       "enriched_at": "2026-11-03",
       "post_modified": "2026-06-06",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "910329f1",
@@ -4592,7 +4619,7 @@
       "enriched": true,
       "enriched_at": "2026-11-20",
       "post_modified": "2024-03-26",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -4746,7 +4773,7 @@
       "enriched": true,
       "enriched_at": "2026-11-02",
       "post_modified": "2026-07-03",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "79fa2810",
@@ -4798,7 +4825,7 @@
       "terms": {
         "status": "ok",
         "url": "https://www.bokfinancial.com/landing-pages/offers/colorado-business-checking-offer",
-        "fetched_at": "2026-11-15"
+        "fetched_at": "2026-12-16"
       }
     },
     {
@@ -4837,7 +4864,7 @@
       "enriched": true,
       "enriched_at": "2026-11-21",
       "post_modified": "2026-07-05",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "3bdbf936",
@@ -4985,7 +5012,7 @@
       "enriched": true,
       "enriched_at": "2026-11-21",
       "post_modified": "2026-05-25",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "910329f1",
@@ -5131,7 +5158,7 @@
       "enriched": true,
       "enriched_at": "2026-10-28",
       "post_modified": "2026-10-26",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -5289,7 +5316,7 @@
       "enriched": true,
       "enriched_at": "2026-12-05",
       "post_modified": "2026-11-16",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -5535,7 +5562,7 @@
       "enriched": true,
       "enriched_at": "2026-11-03",
       "post_modified": "2026-10-02",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "57bf745e",
@@ -5590,85 +5617,13 @@
           "days": null,
           "count": null,
           "source": "doc"
-        },
-        {
-          "id": "cd97ce12",
-          "kind": "balance",
-          "text": "Maintain the average ledger balance requirement",
-          "amount": null,
-          "days": null,
-          "count": null,
-          "source": "bank"
-        },
-        {
-          "id": "e5ef7646",
-          "kind": "balance",
-          "text": "Maintain an average ledger balance of at least $5,000 in the third full month after you open your account.{ {d2140*}}",
-          "amount": 5000,
-          "days": null,
-          "count": null,
-          "source": "bank"
-        },
-        {
-          "id": "17ec39de",
-          "kind": "transactions",
-          "text": "25 transactions every month at no charge—ideal for light activity{ {d2077*}}.",
-          "amount": null,
-          "days": null,
-          "count": 25,
-          "source": "bank"
-        },
-        {
-          "id": "6477f4f3",
-          "kind": "deposit",
-          "text": "Deposit up to $2,500 monthly, in currency deposited or supplied monthly without extra charges.{ {d489*}}",
-          "amount": 2500,
-          "days": null,
-          "count": null,
-          "source": "bank"
-        },
-        {
-          "id": "21ad1980",
-          "kind": "transactions",
-          "text": "250 transactions every month at no charge—great for moderate volume{ {d2077*}}.",
-          "amount": null,
-          "days": null,
-          "count": 250,
-          "source": "bank"
-        },
-        {
-          "id": "669059d3",
-          "kind": "transactions",
-          "text": "500 transactions every month at no charge.{ {d2077*}}",
-          "amount": null,
-          "days": null,
-          "count": 500,
-          "source": "bank"
-        },
-        {
-          "id": "e50fec8d",
-          "kind": "deposit",
-          "text": "Deposit up to $20,000 monthly, in currency deposited or supplied monthly at no extra cost{ {d489*}}.",
-          "amount": 20000,
-          "days": null,
-          "count": null,
-          "source": "bank"
-        },
-        {
-          "id": "8eb48e4c",
-          "kind": "transactions",
-          "text": "Make every transaction a reflection of your business with a debit card that features your logo and design{ {d2091*}}.",
-          "amount": null,
-          "days": null,
-          "count": null,
-          "source": "bank"
         }
       ],
       "hold_days": 180,
       "terms": {
         "status": "ok",
         "url": "https://campaigns.mtb.com/bizbonus",
-        "fetched_at": "2026-11-15"
+        "fetched_at": "2026-12-16"
       }
     },
     {
@@ -5720,7 +5675,7 @@
       "enriched": true,
       "enriched_at": "2026-11-21",
       "post_modified": "2026-10-09",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -5797,7 +5752,7 @@
       "enriched": true,
       "enriched_at": "2026-11-21",
       "post_modified": "2026-10-02",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "1d0e2d7e",
@@ -5867,7 +5822,7 @@
       "enriched": true,
       "enriched_at": "2026-11-21",
       "post_modified": "2024-07-07",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -5964,7 +5919,7 @@
       "enriched": true,
       "enriched_at": "2026-10-27",
       "post_modified": "2026-09-20",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "68052a8d",
@@ -6091,7 +6046,7 @@
       "enriched": true,
       "enriched_at": "2026-10-27",
       "post_modified": "2026-10-16",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -6313,7 +6268,7 @@
       "enriched": true,
       "enriched_at": "2026-11-22",
       "post_modified": "2026-09-13",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -6439,7 +6394,7 @@
       "enriched": true,
       "enriched_at": "2026-11-22",
       "post_modified": "2026-07-12",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -6538,7 +6493,7 @@
       "enriched": true,
       "enriched_at": "2026-11-04",
       "post_modified": "2026-07-13",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c08edc1f",
@@ -6593,13 +6548,40 @@
           "days": 60,
           "count": null,
           "source": "bank"
+        },
+        {
+          "id": "8bd24b6c",
+          "kind": "deposit",
+          "text": "There is a $25 minimum deposit required to open a business checking account online.",
+          "amount": 25,
+          "days": null,
+          "count": null,
+          "source": "bank"
+        },
+        {
+          "id": "48728bf9",
+          "kind": "deposit",
+          "text": "(2) Deposit a total of $5,000 or more in new money into your account;",
+          "amount": 5000,
+          "days": null,
+          "count": null,
+          "source": "bank"
+        },
+        {
+          "id": "f97b1d37",
+          "kind": "deposit",
+          "text": "Micro-deposits are small deposits, typically less than $1, that are sent to your account to verify it is the correct account.",
+          "amount": 1,
+          "days": null,
+          "count": null,
+          "source": "bank"
         }
       ],
       "hold_days": null,
       "terms": {
         "status": "ok",
         "url": "https://www.fultonbank.com/offers/small-business-checking",
-        "fetched_at": "2026-11-15"
+        "fetched_at": "2026-12-16"
       }
     },
     {
@@ -6727,7 +6709,7 @@
       "enriched": true,
       "enriched_at": "2026-11-03",
       "post_modified": "2026-07-02",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "f55087ed",
@@ -6775,6 +6757,15 @@
           "source": "bank"
         },
         {
+          "id": "6b731c7e",
+          "kind": "deposit",
+          "text": "Make qualifying deposits of $1,500 or more from required minimum distributions (RMD) within 90 days of account opening.",
+          "amount": 1500,
+          "days": 90,
+          "count": null,
+          "source": "bank"
+        },
+        {
           "id": "44ccb13f",
           "kind": "balance",
           "text": "Maintain your qualifying balance amount for 90 days.",
@@ -6802,9 +6793,9 @@
           "source": "bank"
         },
         {
-          "id": "4495045d",
+          "id": "866f8a1c",
           "kind": "deposit",
-          "text": "To receive the savings bonus offer: 1) Open an Ameriprise ® Bank Savings Account from October 1, 2026, and 2) Make eligible deposits totaling $25,000 or more within 30 calendar days of account opening and maintain that balance or more for 90 calendar days from the end of 30-day deposit period.",
+          "text": "To receive the savings bonus offer: 1) Open an Ameriprise ® Bank Savings Account from December 1, 2026, and 2) Make eligible deposits totaling $25,000 or more within 30 calendar days of account opening and maintain that balance or more for 90 calendar days from the end of 30-day deposit period.",
           "amount": 25000,
           "days": 30,
           "count": null,
@@ -6851,7 +6842,7 @@
       "terms": {
         "status": "ok",
         "url": "https://www.ameriprise.com/products/ameriprise-bank/checking",
-        "fetched_at": "2026-11-15"
+        "fetched_at": "2026-12-16"
       }
     },
     {
@@ -6888,7 +6879,7 @@
       "enriched": true,
       "enriched_at": "2026-11-04",
       "post_modified": "2026-07-03",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "d2880bec",
@@ -6912,6 +6903,15 @@
           "id": "f714e590",
           "kind": "direct_deposit",
           "text": "Set up qualifying direct deposits of $1,500 or more within 90 days of account opening.",
+          "amount": 1500,
+          "days": 90,
+          "count": null,
+          "source": "bank"
+        },
+        {
+          "id": "6b731c7e",
+          "kind": "deposit",
+          "text": "Make qualifying deposits of $1,500 or more from required minimum distributions (RMD) within 90 days of account opening.",
           "amount": 1500,
           "days": 90,
           "count": null,
@@ -6945,9 +6945,9 @@
           "source": "bank"
         },
         {
-          "id": "4495045d",
+          "id": "866f8a1c",
           "kind": "deposit",
-          "text": "To receive the savings bonus offer: 1) Open an Ameriprise ® Bank Savings Account from October 1, 2026, and 2) Make eligible deposits totaling $25,000 or more within 30 calendar days of account opening and maintain that balance or more for 90 calendar days from the end of 30-day deposit period.",
+          "text": "To receive the savings bonus offer: 1) Open an Ameriprise ® Bank Savings Account from December 1, 2026, and 2) Make eligible deposits totaling $25,000 or more within 30 calendar days of account opening and maintain that balance or more for 90 calendar days from the end of 30-day deposit period.",
           "amount": 25000,
           "days": 30,
           "count": null,
@@ -6994,7 +6994,7 @@
       "terms": {
         "status": "ok",
         "url": "https://www.ameriprise.com/products/ameriprise-bank/checking",
-        "fetched_at": "2026-11-15"
+        "fetched_at": "2026-12-16"
       }
     },
     {
@@ -7034,7 +7034,7 @@
       "enriched": true,
       "enriched_at": "2026-11-28",
       "post_modified": "2026-10-03",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "abe47aa4",
@@ -7090,7 +7090,7 @@
       "enriched": true,
       "enriched_at": "2026-11-06",
       "post_modified": "2026-11-05",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "1fc9f6ad",
@@ -7275,7 +7275,7 @@
       "enriched": true,
       "enriched_at": "2026-11-22",
       "post_modified": "2026-10-02",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -7343,7 +7343,7 @@
       "enriched": true,
       "enriched_at": "2026-11-22",
       "post_modified": "2026-09-15",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -7479,7 +7479,7 @@
       "enriched": true,
       "enriched_at": "2026-12-13",
       "post_modified": "2026-10-11",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -7646,7 +7646,7 @@
       "enriched": true,
       "enriched_at": "2026-11-23",
       "post_modified": "2026-07-13",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -7784,7 +7784,7 @@
       "enriched": true,
       "enriched_at": "2026-10-27",
       "post_modified": "2026-10-20",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -7915,7 +7915,7 @@
       "enriched": true,
       "enriched_at": "2026-11-23",
       "post_modified": "2026-07-17",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -8127,7 +8127,7 @@
       "enriched": true,
       "enriched_at": "2026-11-23",
       "post_modified": "2026-06-13",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "3612ad57",
@@ -8198,7 +8198,7 @@
       "enriched": true,
       "enriched_at": "2026-11-23",
       "post_modified": "2026-11-07",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -8299,7 +8299,7 @@
       "enriched": true,
       "enriched_at": "2026-11-23",
       "post_modified": "2026-02-02",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "3612ad57",
@@ -8375,7 +8375,7 @@
       "enriched": true,
       "enriched_at": "2026-11-24",
       "post_modified": "2026-06-13",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "57bf745e",
@@ -8478,7 +8478,7 @@
       "enriched": true,
       "enriched_at": "2026-11-24",
       "post_modified": "2026-01-22",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -8635,7 +8635,7 @@
       "enriched": true,
       "enriched_at": "2026-11-24",
       "post_modified": "2026-01-24",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "d2880bec",
@@ -8798,7 +8798,7 @@
       "enriched": true,
       "enriched_at": "2026-12-15",
       "post_modified": "2026-12-14",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -8911,7 +8911,7 @@
       "enriched": true,
       "enriched_at": "2026-12-07",
       "post_modified": "2026-10-05",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -9002,7 +9002,7 @@
       "enriched": true,
       "enriched_at": "2026-11-24",
       "post_modified": "2025-01-02",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -9094,7 +9094,7 @@
       "enriched": true,
       "enriched_at": "2026-11-24",
       "post_modified": "2026-02-25",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "d4adf346",
@@ -9246,7 +9246,7 @@
       "enriched": true,
       "enriched_at": "2026-11-04",
       "post_modified": "2026-06-17",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [],
       "hold_days": null,
       "terms": {
@@ -9292,7 +9292,7 @@
       "enriched": true,
       "enriched_at": "2026-11-04",
       "post_modified": "2026-06-04",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -9425,7 +9425,7 @@
       "terms": {
         "status": "ok",
         "url": "https://www.fourleaffcu.com/queens-open-an-account/",
-        "fetched_at": "2026-11-15"
+        "fetched_at": "2026-12-16"
       }
     },
     {
@@ -9474,7 +9474,7 @@
       "enriched": true,
       "enriched_at": "2026-11-25",
       "post_modified": "2026-08-21",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "4097c4c2",
@@ -9630,7 +9630,7 @@
       "enriched": true,
       "enriched_at": "2026-11-04",
       "post_modified": "2026-05-02",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "910329f1",
@@ -9712,7 +9712,7 @@
       "enriched": true,
       "enriched_at": "2026-11-25",
       "post_modified": "2026-10-10",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -9777,7 +9777,7 @@
       "enriched": true,
       "enriched_at": "2026-11-05",
       "post_modified": "2025-12-15",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "b4ac7db3",
@@ -9835,7 +9835,7 @@
       "enriched": true,
       "enriched_at": "2026-11-25",
       "post_modified": "2026-09-17",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "d2880bec",
@@ -10019,7 +10019,7 @@
       "enriched": true,
       "enriched_at": "2026-11-05",
       "post_modified": "2026-08-07",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "57bf745e",
@@ -10219,7 +10219,7 @@
       "enriched": true,
       "enriched_at": "2026-11-05",
       "post_modified": "2026-08-20",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -10306,7 +10306,7 @@
       "enriched": true,
       "enriched_at": "2026-11-06",
       "post_modified": "2026-11-02",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "af708591",
@@ -10517,7 +10517,7 @@
       "enriched": true,
       "enriched_at": "2026-11-25",
       "post_modified": "2021-01-02",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "3612ad57",
@@ -10617,7 +10617,7 @@
       "enriched": true,
       "enriched_at": "2026-11-26",
       "post_modified": "2025-11-08",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [],
       "hold_days": null,
       "terms": {
@@ -10665,7 +10665,7 @@
       "enriched": true,
       "enriched_at": "2026-11-25",
       "post_modified": "2026-06-05",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -10732,7 +10732,7 @@
       "enriched": true,
       "enriched_at": "2026-11-26",
       "post_modified": "2026-11-23",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -10936,7 +10936,7 @@
       "enriched": true,
       "enriched_at": "2026-11-26",
       "post_modified": "2026-11-16",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -11069,7 +11069,7 @@
       "enriched": true,
       "enriched_at": "2026-11-07",
       "post_modified": "2026-07-14",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c8760b5d",
@@ -11226,7 +11226,7 @@
       "enriched": true,
       "enriched_at": "2026-11-26",
       "post_modified": "2026-04-10",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -11396,7 +11396,7 @@
       "enriched": true,
       "enriched_at": "2026-11-26",
       "post_modified": "2026-10-02",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "91a812bf",
@@ -11485,7 +11485,7 @@
       "enriched": true,
       "enriched_at": "2026-11-27",
       "post_modified": "2026-07-13",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -11583,7 +11583,7 @@
       "enriched": true,
       "enriched_at": "2026-11-27",
       "post_modified": "2026-09-03",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "9f5c4066",
@@ -11654,7 +11654,7 @@
       "enriched": true,
       "enriched_at": "2026-11-06",
       "post_modified": "2026-09-10",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -12098,7 +12098,7 @@
       "enriched": true,
       "enriched_at": "2026-12-13",
       "post_modified": "2026-10-10",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "57bf745e",
@@ -12265,7 +12265,7 @@
       "enriched": true,
       "enriched_at": "2026-11-28",
       "post_modified": "2026-11-02",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "3612ad57",
@@ -12376,7 +12376,7 @@
       "enriched": true,
       "enriched_at": "2026-11-27",
       "post_modified": "2026-10-30",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "f7c02df8",
@@ -12558,7 +12558,7 @@
       "enriched": true,
       "enriched_at": "2026-11-27",
       "post_modified": "2026-01-01",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -12704,7 +12704,7 @@
       "enriched": true,
       "enriched_at": "2026-11-28",
       "post_modified": "2025-11-23",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "4230e14e",
@@ -12843,7 +12843,7 @@
       "enriched": true,
       "enriched_at": "2026-11-05",
       "post_modified": "2026-10-30",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -12943,7 +12943,7 @@
       "enriched": true,
       "enriched_at": "2026-11-05",
       "post_modified": "2026-10-29",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "01dfaeec",
@@ -13001,7 +13001,7 @@
       "enriched": true,
       "enriched_at": "2026-11-28",
       "post_modified": "2026-08-10",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "6ee3f620",
@@ -13117,7 +13117,7 @@
       "enriched": true,
       "enriched_at": "2026-11-28",
       "post_modified": "2026-10-04",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -13214,7 +13214,7 @@
       "enriched": true,
       "enriched_at": "2026-12-15",
       "post_modified": "2026-12-10",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -13309,7 +13309,7 @@
       "enriched": true,
       "enriched_at": "2026-12-14",
       "post_modified": "2026-11-02",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "bbad91ba",
@@ -13398,7 +13398,7 @@
       "enriched": true,
       "enriched_at": "2026-11-08",
       "post_modified": "2026-08-24",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "48f22df7",
@@ -13568,7 +13568,7 @@
       "enriched": true,
       "enriched_at": "2026-11-07",
       "post_modified": "2026-09-12",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "f7c02df8",
@@ -13705,7 +13705,7 @@
       "enriched": true,
       "enriched_at": "2026-11-30",
       "post_modified": "2026-11-23",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "a288b440",
@@ -13824,7 +13824,7 @@
       "enriched": true,
       "enriched_at": "2026-11-07",
       "post_modified": "2026-09-10",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "d78dc622",
@@ -13903,7 +13903,7 @@
       "enriched": true,
       "enriched_at": "2026-11-29",
       "post_modified": "2024-08-22",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -13988,7 +13988,7 @@
       "enriched": true,
       "enriched_at": "2026-11-29",
       "post_modified": "2026-03-09",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -14062,7 +14062,7 @@
       "enriched": true,
       "enriched_at": "2026-11-29",
       "post_modified": "2025-09-15",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -14158,7 +14158,7 @@
       "enriched": true,
       "enriched_at": "2026-11-29",
       "post_modified": "2026-07-10",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -14289,7 +14289,7 @@
       "enriched": true,
       "enriched_at": "2026-12-02",
       "post_modified": "2026-07-05",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -14458,7 +14458,7 @@
       "enriched": true,
       "enriched_at": "2026-12-02",
       "post_modified": "2025-01-13",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "48f22df7",
@@ -14534,7 +14534,7 @@
       "enriched": true,
       "enriched_at": "2026-12-02",
       "post_modified": "2026-11-24",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -14607,7 +14607,7 @@
       "enriched": true,
       "enriched_at": "2026-12-02",
       "post_modified": "2026-06-13",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "55156946",
@@ -14675,7 +14675,7 @@
       "enriched": true,
       "enriched_at": "2026-12-03",
       "post_modified": "2026-11-15",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -14834,7 +14834,7 @@
       "enriched": true,
       "enriched_at": "2026-11-08",
       "post_modified": "2026-07-25",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "2430e723",
@@ -14930,7 +14930,7 @@
       "enriched": true,
       "enriched_at": "2026-12-03",
       "post_modified": "2026-11-15",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -15032,7 +15032,7 @@
       "enriched": true,
       "enriched_at": "2026-12-03",
       "post_modified": "2026-11-16",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ce3eb78b",
@@ -15236,7 +15236,7 @@
       "enriched": true,
       "enriched_at": "2026-11-08",
       "post_modified": "2026-07-11",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ad947e37",
@@ -15417,7 +15417,7 @@
       "enriched": true,
       "enriched_at": "2026-12-03",
       "post_modified": "2026-03-12",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "d13f0db3",
@@ -15535,7 +15535,7 @@
       "enriched": true,
       "enriched_at": "2026-12-04",
       "post_modified": "2025-08-16",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "60bea8d5",
@@ -15593,7 +15593,7 @@
       "enriched": true,
       "enriched_at": "2026-12-04",
       "post_modified": "2026-06-09",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -15660,7 +15660,7 @@
       "enriched": true,
       "enriched_at": "2026-11-08",
       "post_modified": "2026-07-18",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "793bac75",
@@ -15776,7 +15776,7 @@
       "enriched": true,
       "enriched_at": "2026-12-04",
       "post_modified": "2026-03-16",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -15861,7 +15861,7 @@
       "enriched": true,
       "enriched_at": "2026-12-04",
       "post_modified": "2025-07-07",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -15961,7 +15961,7 @@
       "enriched": true,
       "enriched_at": "2026-12-04",
       "post_modified": "2025-03-11",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -16028,7 +16028,7 @@
       "enriched": true,
       "enriched_at": "2026-12-05",
       "post_modified": "2026-07-02",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "57bf745e",
@@ -16180,7 +16180,7 @@
       "enriched": true,
       "enriched_at": "2026-10-28",
       "post_modified": "2026-10-16",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "f7c02df8",
@@ -16383,7 +16383,7 @@
       "enriched": true,
       "enriched_at": "2026-10-29",
       "post_modified": "2026-10-16",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "6ee3f620",
@@ -16519,7 +16519,7 @@
       "enriched": true,
       "enriched_at": "2026-12-05",
       "post_modified": "2026-10-20",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -16619,7 +16619,7 @@
       "enriched": true,
       "enriched_at": "2026-11-08",
       "post_modified": "2026-09-05",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "910329f1",
@@ -16729,7 +16729,7 @@
       "enriched": true,
       "enriched_at": "2026-12-05",
       "post_modified": "2026-01-01",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "06fd2531",
@@ -16818,7 +16818,7 @@
       "enriched": true,
       "enriched_at": "2026-12-15",
       "post_modified": "2021-05-10",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -17057,7 +17057,7 @@
       "enriched": true,
       "enriched_at": "2026-12-05",
       "post_modified": "2026-10-01",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -17260,7 +17260,7 @@
       "enriched": true,
       "enriched_at": "2026-11-09",
       "post_modified": "2026-11-03",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "f2eb89f2",
@@ -17325,7 +17325,7 @@
       "enriched": true,
       "enriched_at": "2026-12-06",
       "post_modified": "2026-10-03",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -17468,7 +17468,7 @@
       "enriched": true,
       "enriched_at": "2026-11-30",
       "post_modified": "2026-11-23",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "fd9713c9",
@@ -17561,7 +17561,7 @@
       "enriched": true,
       "enriched_at": "2026-12-06",
       "post_modified": "2026-10-03",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "910329f1",
@@ -17635,7 +17635,7 @@
       "enriched": true,
       "enriched_at": "2026-12-07",
       "post_modified": "2026-11-15",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -17834,7 +17834,7 @@
       "enriched": true,
       "enriched_at": "2026-12-06",
       "post_modified": "2026-08-27",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -17992,7 +17992,7 @@
       "enriched": true,
       "enriched_at": "2026-12-07",
       "post_modified": "2019-07-10",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -18106,7 +18106,7 @@
       "enriched": true,
       "enriched_at": "2026-12-07",
       "post_modified": "2026-07-21",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -18201,7 +18201,7 @@
       "enriched": true,
       "enriched_at": "2026-12-08",
       "post_modified": "2025-09-13",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "f55087ed",
@@ -18401,7 +18401,7 @@
       "enriched": true,
       "enriched_at": "2026-12-08",
       "post_modified": "2026-08-01",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "d2880bec",
@@ -18475,7 +18475,7 @@
       "enriched": true,
       "enriched_at": "2026-12-08",
       "post_modified": "2026-07-08",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "7b8bbfe4",
@@ -18623,7 +18623,7 @@
       "enriched": true,
       "enriched_at": "2026-11-09",
       "post_modified": "2021-11-18",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -18732,7 +18732,7 @@
       "enriched": true,
       "enriched_at": "2026-12-08",
       "post_modified": "2026-08-23",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -18826,7 +18826,7 @@
       "enriched": true,
       "enriched_at": "2026-12-10",
       "post_modified": "2026-01-11",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -18914,7 +18914,7 @@
       "enriched": true,
       "enriched_at": "2026-12-08",
       "post_modified": "2025-10-03",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -18981,7 +18981,7 @@
       "enriched": true,
       "enriched_at": "2026-11-10",
       "post_modified": "2026-11-05",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -19117,7 +19117,7 @@
       "enriched": true,
       "enriched_at": "2026-12-10",
       "post_modified": "2025-02-03",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "3612ad57",
@@ -19226,7 +19226,7 @@
       "enriched": true,
       "enriched_at": "2026-12-10",
       "post_modified": "2026-07-17",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "1d0e2d7e",
@@ -19310,7 +19310,7 @@
       "enriched": true,
       "enriched_at": "2026-12-10",
       "post_modified": "2026-09-03",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -19431,7 +19431,7 @@
       "enriched": true,
       "enriched_at": "2026-12-10",
       "post_modified": "2026-07-01",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -19531,7 +19531,7 @@
       "enriched": true,
       "enriched_at": "2026-12-11",
       "post_modified": "2026-09-08",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "7b8bbfe4",
@@ -19607,7 +19607,7 @@
       "enriched": true,
       "enriched_at": "2026-12-11",
       "post_modified": "2026-09-08",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "57bf745e",
@@ -19687,7 +19687,7 @@
       "enriched": true,
       "enriched_at": "2026-12-11",
       "post_modified": "2026-08-11",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "6ee3f620",
@@ -19789,7 +19789,7 @@
       "enriched": true,
       "enriched_at": "2026-12-11",
       "post_modified": "2026-09-29",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ec041681",
@@ -19886,7 +19886,7 @@
       "enriched": true,
       "enriched_at": "2026-12-11",
       "post_modified": "2026-10-01",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "fd9713c9",
@@ -19974,7 +19974,7 @@
       "enriched": true,
       "enriched_at": "2026-11-09",
       "post_modified": "2026-05-13",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "57bf745e",
@@ -20068,7 +20068,7 @@
       "enriched": true,
       "enriched_at": "2026-12-12",
       "post_modified": "2024-04-23",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "2d381ace",
@@ -20159,7 +20159,7 @@
       "enriched": true,
       "enriched_at": "2026-12-12",
       "post_modified": "2021-04-27",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -20249,7 +20249,7 @@
       "enriched": true,
       "enriched_at": "2026-11-09",
       "post_modified": "2026-06-06",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "a4a41dc8",
@@ -20356,7 +20356,7 @@
       "enriched": true,
       "enriched_at": "2026-12-12",
       "post_modified": "2026-08-26",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "4b14516c",
@@ -20445,7 +20445,7 @@
       "enriched": true,
       "enriched_at": "2026-11-30",
       "post_modified": "2026-11-21",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "910329f1",
@@ -20549,7 +20549,7 @@
       "enriched": true,
       "enriched_at": "2026-12-12",
       "post_modified": "2026-06-03",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "81f95ca9",
@@ -20622,7 +20622,7 @@
       "enriched": true,
       "enriched_at": "2026-12-12",
       "post_modified": "2026-06-10",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -20758,7 +20758,7 @@
       "enriched": true,
       "enriched_at": "2026-12-13",
       "post_modified": "2026-07-11",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -20877,7 +20877,7 @@
       "enriched": true,
       "enriched_at": "2026-12-13",
       "post_modified": "2026-10-30",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "0fc499ac",
@@ -20987,7 +20987,7 @@
       "enriched": true,
       "enriched_at": "2026-12-13",
       "post_modified": "2026-05-26",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "96a4c55b",
@@ -21078,7 +21078,7 @@
       "enriched": true,
       "enriched_at": "2026-12-14",
       "post_modified": "2024-01-18",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "6ee3f620",
@@ -21160,7 +21160,7 @@
       "enriched": true,
       "enriched_at": "2026-10-28",
       "post_modified": "2026-10-25",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -21261,7 +21261,7 @@
       "enriched": true,
       "enriched_at": "2026-11-09",
       "post_modified": "2026-10-30",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "fefb5530",
@@ -21374,7 +21374,7 @@
       "enriched": true,
       "enriched_at": "2026-12-14",
       "post_modified": "2026-09-30",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -21541,7 +21541,7 @@
       "enriched": true,
       "enriched_at": "2026-12-15",
       "post_modified": "2026-06-06",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -21692,7 +21692,7 @@
       "enriched": true,
       "enriched_at": "2026-12-14",
       "post_modified": "2026-10-14",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -21849,9 +21849,9 @@
       "anti_churn_months": 12,
       "additional_requirements": "See below",
       "enriched": true,
-      "enriched_at": "2026-10-16",
+      "enriched_at": "2026-12-16",
       "post_modified": "2026-04-27",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "abe47aa4",
@@ -21946,7 +21946,7 @@
       "enriched": true,
       "enriched_at": "2026-12-14",
       "post_modified": "2026-10-10",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -22029,7 +22029,7 @@
       "enriched": true,
       "enriched_at": "2026-11-10",
       "post_modified": "2026-10-25",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [],
       "hold_days": null,
       "terms": {
@@ -22075,9 +22075,9 @@
       "anti_churn_months": null,
       "additional_requirements": "See below",
       "enriched": true,
-      "enriched_at": "2026-10-16",
+      "enriched_at": "2026-12-16",
       "post_modified": "2026-09-01",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "910329f1",
@@ -22152,9 +22152,9 @@
       "anti_churn_months": null,
       "additional_requirements": "See below",
       "enriched": true,
-      "enriched_at": "2026-10-17",
+      "enriched_at": "2026-12-16",
       "post_modified": "2026-07-21",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -22282,9 +22282,9 @@
       "anti_churn_months": null,
       "additional_requirements": "See below",
       "enriched": true,
-      "enriched_at": "2026-10-16",
+      "enriched_at": "2026-12-16",
       "post_modified": "2026-07-02",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -22367,7 +22367,7 @@
       "enriched": true,
       "enriched_at": "2026-11-10",
       "post_modified": "2026-01-01",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "6ee3f620",
@@ -22456,9 +22456,9 @@
       "anti_churn_months": null,
       "additional_requirements": "See below",
       "enriched": true,
-      "enriched_at": "2026-10-17",
+      "enriched_at": "2026-12-16",
       "post_modified": "2026-08-05",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ce3eb78b",
@@ -22824,7 +22824,7 @@
       "enriched": true,
       "enriched_at": "2026-11-10",
       "post_modified": "2026-06-03",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "48f22df7",
@@ -22916,7 +22916,7 @@
       "enriched": true,
       "enriched_at": "2026-10-17",
       "post_modified": "2026-04-30",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -22999,7 +22999,7 @@
       "enriched": true,
       "enriched_at": "2026-11-10",
       "post_modified": "2026-09-03",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "d2880bec",
@@ -23113,7 +23113,7 @@
       "enriched": true,
       "enriched_at": "2026-11-11",
       "post_modified": "2026-10-07",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "57bf745e",
@@ -23225,7 +23225,7 @@
       "enriched": true,
       "enriched_at": "2026-11-11",
       "post_modified": "2025-06-23",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -23338,7 +23338,7 @@
       "enriched": true,
       "enriched_at": "2026-11-11",
       "post_modified": "2026-06-02",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "4b37fbe2",
@@ -23396,13 +23396,13 @@
     {
       "id": "rakuten-alliant-credit-union-100-10000-checking-bonus",
       "bank": "Alliant Credit Union",
-      "title": "Alliant Credit Union $100-$400",
+      "title": "Alliant Credit Union $100-$350",
       "section": "checking",
-      "summary": "This bonus is offered via Rakuten.",
+      "summary": "This bonus is offered via Rakuten. Has been as high as $400 recently.",
       "doc_url": "https://www.doctorofcredit.com/rakuten-alliant-credit-union-100-10000-checking-bonus/",
       "offer_url": null,
       "bonus_min": 100,
-      "bonus_max": 400,
+      "bonus_max": 350,
       "availability": {
         "nationwide": true,
         "states": []
@@ -23427,7 +23427,7 @@
       "enriched": true,
       "enriched_at": "2026-12-15",
       "post_modified": "2026-12-14",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -23544,7 +23544,7 @@
       "enriched": true,
       "enriched_at": "2026-10-18",
       "post_modified": "2026-03-23",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -23678,7 +23678,7 @@
       "enriched": true,
       "enriched_at": "2026-10-23",
       "post_modified": "2026-10-22",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "d1e988c5",
@@ -23769,7 +23769,7 @@
       "enriched": true,
       "enriched_at": "2026-11-11",
       "post_modified": "2026-05-23",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "05564d0c",
@@ -23822,7 +23822,7 @@
       "enriched": true,
       "enriched_at": "2026-11-11",
       "post_modified": "2026-08-28",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -23943,7 +23943,7 @@
       "enriched": true,
       "enriched_at": "2026-10-19",
       "post_modified": "2026-07-08",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -24172,7 +24172,7 @@
       "enriched": true,
       "enriched_at": "2026-10-18",
       "post_modified": "2026-07-18",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -24273,7 +24273,7 @@
       "enriched": true,
       "enriched_at": "2026-11-12",
       "post_modified": "2026-11-12",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -24436,7 +24436,7 @@
       "enriched": true,
       "enriched_at": "2026-10-18",
       "post_modified": "2026-09-30",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "57bf745e",
@@ -24618,7 +24618,7 @@
       "enriched": true,
       "enriched_at": "2026-10-18",
       "post_modified": "2026-10-01",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -24741,7 +24741,7 @@
       "enriched": true,
       "enriched_at": "2026-10-28",
       "post_modified": "2026-10-19",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -24931,7 +24931,7 @@
       "enriched": true,
       "enriched_at": "2026-10-20",
       "post_modified": "2026-10-10",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "7212e3cf",
@@ -25003,7 +25003,7 @@
       "enriched": true,
       "enriched_at": "2026-11-12",
       "post_modified": "2026-07-17",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "f0d073cb",
@@ -25204,7 +25204,7 @@
       "enriched": true,
       "enriched_at": "2026-10-19",
       "post_modified": "2026-09-01",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "d2880bec",
@@ -25344,7 +25344,7 @@
       "enriched": true,
       "enriched_at": "2026-11-12",
       "post_modified": "2016-07-06",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [],
       "hold_days": null,
       "terms": {
@@ -25390,7 +25390,7 @@
       "enriched": true,
       "enriched_at": "2026-10-19",
       "post_modified": "2026-03-27",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ce3eb78b",
@@ -25465,7 +25465,7 @@
       "enriched": true,
       "enriched_at": "2026-10-20",
       "post_modified": "2026-07-22",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -25547,7 +25547,7 @@
       "enriched": true,
       "enriched_at": "2026-10-29",
       "post_modified": "2026-10-25",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "3746069c",
@@ -25686,7 +25686,7 @@
       "enriched": true,
       "enriched_at": "2026-10-20",
       "post_modified": "2026-03-10",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "7b8bbfe4",
@@ -25771,7 +25771,7 @@
       "enriched": true,
       "enriched_at": "2026-11-12",
       "post_modified": "2026-06-03",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "910329f1",
@@ -25982,7 +25982,7 @@
       "enriched": true,
       "enriched_at": "2026-10-20",
       "post_modified": "2023-10-16",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -26148,7 +26148,7 @@
       "enriched": true,
       "enriched_at": "2026-10-20",
       "post_modified": "2026-10-10",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "f7c02df8",
@@ -26296,7 +26296,7 @@
       "enriched": true,
       "enriched_at": "2026-10-22",
       "post_modified": "2026-01-20",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "48f22df7",
@@ -26375,7 +26375,7 @@
       "enriched": true,
       "enriched_at": "2026-10-21",
       "post_modified": "2026-03-22",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -26446,7 +26446,7 @@
       "enriched": true,
       "enriched_at": "2026-10-21",
       "post_modified": "2026-10-13",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -26562,7 +26562,7 @@
       "enriched": true,
       "enriched_at": "2026-11-12",
       "post_modified": "2026-10-03",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "2418bab6",
@@ -26717,7 +26717,7 @@
       "enriched": true,
       "enriched_at": "2026-11-13",
       "post_modified": "2026-11-11",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -26893,7 +26893,7 @@
       "enriched": true,
       "enriched_at": "2026-11-13",
       "post_modified": "2025-11-04",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "aadb2dfd",
@@ -27105,7 +27105,7 @@
       "enriched": true,
       "enriched_at": "2026-10-22",
       "post_modified": "2026-07-15",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "d2880bec",
@@ -27201,7 +27201,7 @@
       "enriched": true,
       "enriched_at": "2026-10-24",
       "post_modified": "2026-09-19",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -27288,7 +27288,7 @@
       "enriched": true,
       "enriched_at": "2026-10-22",
       "post_modified": "2026-10-09",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -27375,7 +27375,7 @@
       "enriched": true,
       "enriched_at": "2026-10-22",
       "post_modified": "2026-08-15",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "6ee3f620",
@@ -27462,7 +27462,7 @@
       "enriched": true,
       "enriched_at": "2026-10-23",
       "post_modified": "2026-08-15",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "6ee3f620",
@@ -27548,7 +27548,7 @@
       "enriched": true,
       "enriched_at": "2026-10-24",
       "post_modified": "2026-03-27",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -27693,7 +27693,7 @@
       "enriched": true,
       "enriched_at": "2026-10-23",
       "post_modified": "2023-06-26",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "7c219093",
@@ -27800,7 +27800,7 @@
       "enriched": true,
       "enriched_at": "2026-10-24",
       "post_modified": "2026-01-12",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -27876,7 +27876,7 @@
       "enriched": true,
       "enriched_at": "2026-10-24",
       "post_modified": "2026-07-11",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "0cb9883d",
@@ -28006,7 +28006,7 @@
       "enriched": true,
       "enriched_at": "2026-10-24",
       "post_modified": "2022-07-19",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -28133,7 +28133,7 @@
       "enriched": true,
       "enriched_at": "2026-10-25",
       "post_modified": "2026-07-04",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "3612ad57",
@@ -28269,7 +28269,7 @@
       "enriched": true,
       "enriched_at": "2026-10-25",
       "post_modified": "2026-09-01",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -28353,7 +28353,7 @@
       "enriched": true,
       "enriched_at": "2026-12-02",
       "post_modified": "2026-11-28",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "60349ba0",
@@ -28418,7 +28418,7 @@
       "enriched": true,
       "enriched_at": "2026-11-13",
       "post_modified": "2026-11-10",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [],
       "hold_days": null,
       "terms": {
@@ -28461,7 +28461,7 @@
       "enriched": true,
       "enriched_at": "2026-11-13",
       "post_modified": "2026-11-10",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "1b78c9c1",
@@ -28535,7 +28535,7 @@
       "enriched": true,
       "enriched_at": "2026-11-13",
       "post_modified": "2026-09-06",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "2c918ae5",
@@ -28630,7 +28630,7 @@
       "enriched": true,
       "enriched_at": "2026-10-25",
       "post_modified": "2026-10-12",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -28758,7 +28758,7 @@
       "enriched": true,
       "enriched_at": "2026-10-26",
       "post_modified": "2022-01-05",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "3612ad57",
@@ -28858,7 +28858,7 @@
       "enriched": true,
       "enriched_at": "2026-10-25",
       "post_modified": "2026-03-28",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "f7c02df8",
@@ -28945,7 +28945,7 @@
       "enriched": true,
       "enriched_at": "2026-10-26",
       "post_modified": "2025-11-15",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ce3eb78b",
@@ -29031,7 +29031,7 @@
       "enriched": true,
       "enriched_at": "2026-10-29",
       "post_modified": "2026-06-05",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "abe47aa4",
@@ -29176,7 +29176,7 @@
       "enriched": true,
       "enriched_at": "2026-10-26",
       "post_modified": "2025-07-08",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "c9ca6d4c",
@@ -29270,7 +29270,7 @@
       "enriched": true,
       "enriched_at": "2026-10-29",
       "post_modified": "2026-10-19",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "06fd2531",
@@ -29337,7 +29337,7 @@
       "enriched": true,
       "enriched_at": "2026-11-14",
       "post_modified": "2026-09-22",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "910329f1",
@@ -29422,7 +29422,7 @@
       "enriched": true,
       "enriched_at": "2026-10-29",
       "post_modified": "2019-10-07",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "ff83ecb3",
@@ -29498,7 +29498,7 @@
       "enriched": true,
       "enriched_at": "2026-10-30",
       "post_modified": "2020-10-27",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "dc43ed80",
@@ -29651,7 +29651,7 @@
       "enriched": true,
       "enriched_at": "2026-10-30",
       "post_modified": "2026-09-12",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "d2880bec",
@@ -29813,7 +29813,7 @@
       "enriched": true,
       "enriched_at": "2026-11-14",
       "post_modified": "2026-10-07",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "9b744c77",
@@ -29871,7 +29871,7 @@
       "enriched": true,
       "enriched_at": "2026-11-14",
       "post_modified": "2022-02-08",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "conditions": [
         {
           "id": "57bf745e",
